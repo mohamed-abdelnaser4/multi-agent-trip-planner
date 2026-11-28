@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trip Planner — Multi-Agent Handoff Demo</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="/static/styles.css?v=20261128" />
+</head>
+<body>
+  <div class="sim-banner" role="status">
+    <strong>Simulated demo data.</strong> Every flight, hotel, activity and price on this page is generated locally. Nothing is bookable.
+  </div>
+
+  <header class="app-header">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">TP</div>
+      <div>
+        <h1>Trip Planner</h1>
+        <p class="brand-sub">Multi-agent handoff demo</p>
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="meter" title="Session token and cost usage">
+        <span id="meter-tokens">0 tokens</span>
+        <span id="meter-cost">$0.0000</span>
+        <span id="meter-turns">0 turns</span>
+      </div>
+      <button id="theme-toggle" class="icon-button" type="button" aria-label="Toggle colour theme">Theme</button>
+    </div>
+  </header>
+
+  <nav class="mobile-tabs" aria-label="Mobile panes">
+    <button class="tab active" data-pane="chat" type="button">Conversation</button>
+    <button class="tab" data-pane="trip" type="button">Trip</button>
+  </nav>
+
+  <main class="layout">
+    <section class="pane chat-pane" id="pane-chat" aria-label="Conversation">
+      <div class="pane-head">
+        <h2>Conversation</h2>
+        <button id="reset-button" class="ghost-button" type="button">Reset</button>
+      </div>
+      <div id="messages" class="messages" aria-live="polite"></div>
+      <div id="working" class="working" aria-live="polite"></div>
+      <div id="examples" class="examples">
+        <p>Try an example:</p>
+        <button type="button" class="example" data-prompt="5 days in March from Cairo for two, about $3,000, warm weather, food and history, relaxed pace">5 days in March from Cairo, $3,000, warm, food and history</button>
+        <button type="button" class="example" data-prompt="4 days in Tokyo from London for two, $1,200 total, food and art, balanced pace, any weather">4 days in Tokyo from London, $1,200, food and art</button>
+        <button type="button" class="example" data-prompt="3 nights in Lisbon from Berlin for two, $2,500, art and food, relaxed pace, mild weather">3 nights in Lisbon, $2,500, art and food</button>
+      </div>
+      <form id="chat-form" class="composer">
+        <label class="sr-only" for="chat-input">Message</label>
+        <textarea id="chat-input" rows="2" maxlength="2000" placeholder="Describe your trip…" required></textarea>
+        <button id="send-button" type="submit">Send</button>
+      </form>
+    </section>
+
+    <section class="pane trip-pane" id="pane-trip" aria-label="Trip details">
+      <div class="trip-scroll">
+        <section class="card timeline-card">
+          <div class="card-head">
+            <h2>Agent timeline</h2>
+            <span id="active-agent" class="pill">Concierge</span>
+          </div>
+          <div id="timeline" class="timeline"></div>
+          <div id="handoff-chips" class="handoff-chips"></div>
+        </section>
+
+        <section class="card">
+          <div class="card-head"><h2>Destination comparison</h2></div>
+          <div id="comparison" class="panel-body empty">No destination shortlist yet.</div>
+        </section>
+
+        <section class="card">
+          <div class="card-head"><h2>Flights and hotel</h2></div>
+          <div id="logistics" class="panel-body empty">Flights and hotel will appear here.</div>
+        </section>
+
+        <section class="card">
+          <div class="card-head"><h2>Budget</h2></div>
+          <div id="budget" class="panel-body empty">Budget will appear after flights and hotel are chosen.</div>
+        </section>
+
+        <section class="card">
+          <div class="card-head"><h2>Itinerary</h2></div>
+          <div id="itinerary" class="panel-body empty">The day-by-day plan will appear here.</div>
+        </section>
+
+        <section class="card">
+          <div class="card-head"><h2>Map</h2><span class="sim-badge">Simulated</span></div>
+          <div id="map" class="map" aria-label="Map of hotel and itinerary stops"></div>
+          <p class="map-note">Map data © OpenStreetMap contributors.</p>
+        </section>
+
+        <section class="card">
+          <details id="trace-drawer">
+            <summary>Trace drawer <span id="trace-count" class="muted"></span></summary>
+            <div id="trace" class="trace-list"></div>
+          </details>
+        </section>
+
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="alert" aria-live="assertive"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/static/app.js?v=20261128"></script>
+</body>
+</html>

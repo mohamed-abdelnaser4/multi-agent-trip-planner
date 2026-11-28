@@ -1,0 +1,1855 @@
+{
+  "climate": {
+    "athens": [
+      {
+        "avg_high_c": 14.1,
+        "avg_low_c": 6.9,
+        "month": 1,
+        "rainy_day_share": 0.3
+      },
+      {
+        "avg_high_c": 14.9,
+        "avg_low_c": 7.4,
+        "month": 2,
+        "rainy_day_share": 0.26
+      },
+      {
+        "avg_high_c": 17.3,
+        "avg_low_c": 9.1,
+        "month": 3,
+        "rainy_day_share": 0.28
+      },
+      {
+        "avg_high_c": 21.2,
+        "avg_low_c": 13.6,
+        "month": 4,
+        "rainy_day_share": 0.2
+      },
+      {
+        "avg_high_c": 25.6,
+        "avg_low_c": 17.2,
+        "month": 5,
+        "rainy_day_share": 0.18
+      },
+      {
+        "avg_high_c": 26.1,
+        "avg_low_c": 18.5,
+        "month": 6,
+        "rainy_day_share": 0.1
+      },
+      {
+        "avg_high_c": 26.9,
+        "avg_low_c": 18.4,
+        "month": 7,
+        "rainy_day_share": 0.08
+      },
+      {
+        "avg_high_c": 27.4,
+        "avg_low_c": 20.0,
+        "month": 8,
+        "rainy_day_share": 0.09
+      },
+      {
+        "avg_high_c": 24.6,
+        "avg_low_c": 16.0,
+        "month": 9,
+        "rainy_day_share": 0.18
+      },
+      {
+        "avg_high_c": 21.9,
+        "avg_low_c": 13.8,
+        "month": 10,
+        "rainy_day_share": 0.16
+      },
+      {
+        "avg_high_c": 17.4,
+        "avg_low_c": 9.8,
+        "month": 11,
+        "rainy_day_share": 0.24
+      },
+      {
+        "avg_high_c": 15.3,
+        "avg_low_c": 7.1,
+        "month": 12,
+        "rainy_day_share": 0.31
+      }
+    ],
+    "bangkok": [
+      {
+        "avg_high_c": 29.1,
+        "avg_low_c": 23.0,
+        "month": 1,
+        "rainy_day_share": 0.41
+      },
+      {
+        "avg_high_c": 29.5,
+        "avg_low_c": 23.4,
+        "month": 2,
+        "rainy_day_share": 0.45
+      },
+      {
+        "avg_high_c": 31.2,
+        "avg_low_c": 24.2,
+        "month": 3,
+        "rainy_day_share": 0.37
+      },
+      {
+        "avg_high_c": 31.7,
+        "avg_low_c": 26.1,
+        "month": 4,
+        "rainy_day_share": 0.39
+      },
+      {
+        "avg_high_c": 31.6,
+        "avg_low_c": 24.9,
+        "month": 5,
+        "rainy_day_share": 0.28
+      },
+      {
+        "avg_high_c": 31.7,
+        "avg_low_c": 25.3,
+        "month": 6,
+        "rainy_day_share": 0.24
+      },
+      {
+        "avg_high_c": 33.9,
+        "avg_low_c": 28.0,
+        "month": 7,
+        "rainy_day_share": 0.27
+      },
+      {
+        "avg_high_c": 33.2,
+        "avg_low_c": 27.5,
+        "month": 8,
+        "rainy_day_share": 0.24
+      },
+      {
+        "avg_high_c": 32.5,
+        "avg_low_c": 25.7,
+        "month": 9,
+        "rainy_day_share": 0.33
+      },
+      {
+        "avg_high_c": 31.5,
+        "avg_low_c": 25.7,
+        "month": 10,
+        "rainy_day_share": 0.39
+      },
+      {
+        "avg_high_c": 29.3,
+        "avg_low_c": 23.4,
+        "month": 11,
+        "rainy_day_share": 0.36
+      },
+      {
+        "avg_high_c": 28.1,
+        "avg_low_c": 21.5,
+        "month": 12,
+        "rainy_day_share": 0.43
+      }
+    ],
+    "barcelona": [
+      {
+        "avg_high_c": 13.0,
+        "avg_low_c": 4.5,
+        "month": 1,
+        "rainy_day_share": 0.28
+      },
+      {
+        "avg_high_c": 15.8,
+        "avg_low_c": 7.1,
+        "month": 2,
+        "rainy_day_share": 0.25
+      },
+      {
+        "avg_high_c": 17.7,
+        "avg_low_c": 8.9,
+        "month": 3,
+        "rainy_day_share": 0.25
+      },
+      {
+        "avg_high_c": 21.3,
+        "avg_low_c": 13.6,
+        "month": 4,
+        "rainy_day_share": 0.2
+      },
+      {
+        "avg_high_c": 24.3,
+        "avg_low_c": 15.8,
+        "month": 5,
+        "rainy_day_share": 0.16
+      },
+      {
+        "avg_high_c": 26.3,
+        "avg_low_c": 18.0,
+        "month": 6,
+        "rainy_day_share": 0.12
+      },
+      {
+        "avg_high_c": 28.8,
+        "avg_low_c": 20.5,
+        "month": 7,
+        "rainy_day_share": 0.07
+      },
+      {
+        "avg_high_c": 28.0,
+        "avg_low_c": 20.5,
+        "month": 8,
+        "rainy_day_share": 0.14
+      },
+      {
+        "avg_high_c": 25.1,
+        "avg_low_c": 16.8,
+        "month": 9,
+        "rainy_day_share": 0.17
+      },
+      {
+        "avg_high_c": 21.3,
+        "avg_low_c": 14.0,
+        "month": 10,
+        "rainy_day_share": 0.24
+      },
+      {
+        "avg_high_c": 16.8,
+        "avg_low_c": 9.4,
+        "month": 11,
+        "rainy_day_share": 0.25
+      },
+      {
+        "avg_high_c": 13.9,
+        "avg_low_c": 6.3,
+        "month": 12,
+        "rainy_day_share": 0.3
+      }
+    ],
+    "berlin": [
+      {
+        "avg_high_c": 6.9,
+        "avg_low_c": -1.8,
+        "month": 1,
+        "rainy_day_share": 0.47
+      },
+      {
+        "avg_high_c": 8.0,
+        "avg_low_c": -1.2,
+        "month": 2,
+        "rainy_day_share": 0.45
+      },
+      {
+        "avg_high_c": 11.2,
+        "avg_low_c": 2.2,
+        "month": 3,
+        "rainy_day_share": 0.4
+      },
+      {
+        "avg_high_c": 14.7,
+        "avg_low_c": 5.7,
+        "month": 4,
+        "rainy_day_share": 0.31
+      },
+      {
+        "avg_high_c": 18.3,
+        "avg_low_c": 9.5,
+        "month": 5,
+        "rainy_day_share": 0.31
+      },
+      {
+        "avg_high_c": 22.1,
+        "avg_low_c": 13.8,
+        "month": 6,
+        "rainy_day_share": 0.28
+      },
+      {
+        "avg_high_c": 24.3,
+        "avg_low_c": 15.6,
+        "month": 7,
+        "rainy_day_share": 0.25
+      },
+      {
+        "avg_high_c": 23.8,
+        "avg_low_c": 15.2,
+        "month": 8,
+        "rainy_day_share": 0.21
+      },
+      {
+        "avg_high_c": 19.2,
+        "avg_low_c": 10.5,
+        "month": 9,
+        "rainy_day_share": 0.29
+      },
+      {
+        "avg_high_c": 15.6,
+        "avg_low_c": 6.2,
+        "month": 10,
+        "rainy_day_share": 0.37
+      },
+      {
+        "avg_high_c": 11.5,
+        "avg_low_c": 2.9,
+        "month": 11,
+        "rainy_day_share": 0.38
+      },
+      {
+        "avg_high_c": 7.9,
+        "avg_low_c": -0.1,
+        "month": 12,
+        "rainy_day_share": 0.39
+      }
+    ],
+    "cairo": [
+      {
+        "avg_high_c": 22.6,
+        "avg_low_c": 15.4,
+        "month": 1,
+        "rainy_day_share": 0.11
+      },
+      {
+        "avg_high_c": 22.4,
+        "avg_low_c": 15.6,
+        "month": 2,
+        "rainy_day_share": 0.11
+      },
+      {
+        "avg_high_c": 25.7,
+        "avg_low_c": 18.6,
+        "month": 3,
+        "rainy_day_share": 0.04
+      },
+      {
+        "avg_high_c": 31.1,
+        "avg_low_c": 23.7,
+        "month": 4,
+        "rainy_day_share": 0.05
+      },
+      {
+        "avg_high_c": 33.2,
+        "avg_low_c": 25.3,
+        "month": 5,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 37.8,
+        "avg_low_c": 30.0,
+        "month": 6,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 38.2,
+        "avg_low_c": 30.8,
+        "month": 7,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 36.0,
+        "avg_low_c": 28.5,
+        "month": 8,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 34.5,
+        "avg_low_c": 26.5,
+        "month": 9,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 31.1,
+        "avg_low_c": 24.6,
+        "month": 10,
+        "rainy_day_share": 0.05
+      },
+      {
+        "avg_high_c": 26.4,
+        "avg_low_c": 19.0,
+        "month": 11,
+        "rainy_day_share": 0.09
+      },
+      {
+        "avg_high_c": 24.1,
+        "avg_low_c": 17.2,
+        "month": 12,
+        "rainy_day_share": 0.09
+      }
+    ],
+    "cape-town": [
+      {
+        "avg_high_c": 29.2,
+        "avg_low_c": 20.9,
+        "month": 1,
+        "rainy_day_share": 0.09
+      },
+      {
+        "avg_high_c": 27.0,
+        "avg_low_c": 19.1,
+        "month": 2,
+        "rainy_day_share": 0.12
+      },
+      {
+        "avg_high_c": 23.6,
+        "avg_low_c": 16.1,
+        "month": 3,
+        "rainy_day_share": 0.17
+      },
+      {
+        "avg_high_c": 20.2,
+        "avg_low_c": 12.3,
+        "month": 4,
+        "rainy_day_share": 0.18
+      },
+      {
+        "avg_high_c": 17.2,
+        "avg_low_c": 9.1,
+        "month": 5,
+        "rainy_day_share": 0.29
+      },
+      {
+        "avg_high_c": 15.3,
+        "avg_low_c": 8.3,
+        "month": 6,
+        "rainy_day_share": 0.31
+      },
+      {
+        "avg_high_c": 15.1,
+        "avg_low_c": 7.0,
+        "month": 7,
+        "rainy_day_share": 0.26
+      },
+      {
+        "avg_high_c": 15.4,
+        "avg_low_c": 8.2,
+        "month": 8,
+        "rainy_day_share": 0.25
+      },
+      {
+        "avg_high_c": 17.2,
+        "avg_low_c": 9.4,
+        "month": 9,
+        "rainy_day_share": 0.23
+      },
+      {
+        "avg_high_c": 20.2,
+        "avg_low_c": 12.0,
+        "month": 10,
+        "rainy_day_share": 0.17
+      },
+      {
+        "avg_high_c": 25.2,
+        "avg_low_c": 17.4,
+        "month": 11,
+        "rainy_day_share": 0.12
+      },
+      {
+        "avg_high_c": 27.8,
+        "avg_low_c": 19.6,
+        "month": 12,
+        "rainy_day_share": 0.1
+      }
+    ],
+    "chefchaouen": [
+      {
+        "avg_high_c": 14.7,
+        "avg_low_c": 7.6,
+        "month": 1,
+        "rainy_day_share": 0.33
+      },
+      {
+        "avg_high_c": 15.3,
+        "avg_low_c": 6.9,
+        "month": 2,
+        "rainy_day_share": 0.28
+      },
+      {
+        "avg_high_c": 17.7,
+        "avg_low_c": 10.9,
+        "month": 3,
+        "rainy_day_share": 0.28
+      },
+      {
+        "avg_high_c": 21.2,
+        "avg_low_c": 13.8,
+        "month": 4,
+        "rainy_day_share": 0.22
+      },
+      {
+        "avg_high_c": 25.2,
+        "avg_low_c": 18.2,
+        "month": 5,
+        "rainy_day_share": 0.15
+      },
+      {
+        "avg_high_c": 26.9,
+        "avg_low_c": 19.4,
+        "month": 6,
+        "rainy_day_share": 0.14
+      },
+      {
+        "avg_high_c": 26.9,
+        "avg_low_c": 19.3,
+        "month": 7,
+        "rainy_day_share": 0.14
+      },
+      {
+        "avg_high_c": 27.8,
+        "avg_low_c": 19.6,
+        "month": 8,
+        "rainy_day_share": 0.1
+      },
+      {
+        "avg_high_c": 25.2,
+        "avg_low_c": 18.0,
+        "month": 9,
+        "rainy_day_share": 0.17
+      },
+      {
+        "avg_high_c": 20.3,
+        "avg_low_c": 12.6,
+        "month": 10,
+        "rainy_day_share": 0.18
+      },
+      {
+        "avg_high_c": 17.3,
+        "avg_low_c": 9.8,
+        "month": 11,
+        "rainy_day_share": 0.26
+      },
+      {
+        "avg_high_c": 14.0,
+        "avg_low_c": 6.8,
+        "month": 12,
+        "rainy_day_share": 0.26
+      }
+    ],
+    "denpasar": [
+      {
+        "avg_high_c": 33.1,
+        "avg_low_c": 27.6,
+        "month": 1,
+        "rainy_day_share": 0.24
+      },
+      {
+        "avg_high_c": 33.4,
+        "avg_low_c": 27.6,
+        "month": 2,
+        "rainy_day_share": 0.24
+      },
+      {
+        "avg_high_c": 31.5,
+        "avg_low_c": 25.8,
+        "month": 3,
+        "rainy_day_share": 0.29
+      },
+      {
+        "avg_high_c": 31.1,
+        "avg_low_c": 25.9,
+        "month": 4,
+        "rainy_day_share": 0.33
+      },
+      {
+        "avg_high_c": 29.5,
+        "avg_low_c": 23.4,
+        "month": 5,
+        "rainy_day_share": 0.43
+      },
+      {
+        "avg_high_c": 29.3,
+        "avg_low_c": 23.9,
+        "month": 6,
+        "rainy_day_share": 0.43
+      },
+      {
+        "avg_high_c": 29.5,
+        "avg_low_c": 23.7,
+        "month": 7,
+        "rainy_day_share": 0.44
+      },
+      {
+        "avg_high_c": 28.7,
+        "avg_low_c": 22.8,
+        "month": 8,
+        "rainy_day_share": 0.41
+      },
+      {
+        "avg_high_c": 29.4,
+        "avg_low_c": 23.0,
+        "month": 9,
+        "rainy_day_share": 0.42
+      },
+      {
+        "avg_high_c": 30.7,
+        "avg_low_c": 24.3,
+        "month": 10,
+        "rainy_day_share": 0.35
+      },
+      {
+        "avg_high_c": 33.1,
+        "avg_low_c": 27.7,
+        "month": 11,
+        "rainy_day_share": 0.34
+      },
+      {
+        "avg_high_c": 33.3,
+        "avg_low_c": 27.7,
+        "month": 12,
+        "rainy_day_share": 0.29
+      }
+    ],
+    "dubai": [
+      {
+        "avg_high_c": 22.7,
+        "avg_low_c": 16.2,
+        "month": 1,
+        "rainy_day_share": 0.16
+      },
+      {
+        "avg_high_c": 24.0,
+        "avg_low_c": 17.2,
+        "month": 2,
+        "rainy_day_share": 0.14
+      },
+      {
+        "avg_high_c": 26.5,
+        "avg_low_c": 19.2,
+        "month": 3,
+        "rainy_day_share": 0.12
+      },
+      {
+        "avg_high_c": 31.2,
+        "avg_low_c": 24.6,
+        "month": 4,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 34.3,
+        "avg_low_c": 28.0,
+        "month": 5,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 37.0,
+        "avg_low_c": 30.3,
+        "month": 6,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 38.4,
+        "avg_low_c": 30.7,
+        "month": 7,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 37.7,
+        "avg_low_c": 31.2,
+        "month": 8,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 34.4,
+        "avg_low_c": 27.4,
+        "month": 9,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 31.0,
+        "avg_low_c": 23.2,
+        "month": 10,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 26.4,
+        "avg_low_c": 19.9,
+        "month": 11,
+        "rainy_day_share": 0.04
+      },
+      {
+        "avg_high_c": 24.0,
+        "avg_low_c": 17.5,
+        "month": 12,
+        "rainy_day_share": 0.15
+      }
+    ],
+    "hallstatt": [
+      {
+        "avg_high_c": 5.4,
+        "avg_low_c": -3.3,
+        "month": 1,
+        "rainy_day_share": 0.43
+      },
+      {
+        "avg_high_c": 7.5,
+        "avg_low_c": -0.2,
+        "month": 2,
+        "rainy_day_share": 0.45
+      },
+      {
+        "avg_high_c": 11.3,
+        "avg_low_c": 3.5,
+        "month": 3,
+        "rainy_day_share": 0.36
+      },
+      {
+        "avg_high_c": 13.9,
+        "avg_low_c": 5.7,
+        "month": 4,
+        "rainy_day_share": 0.34
+      },
+      {
+        "avg_high_c": 19.9,
+        "avg_low_c": 10.9,
+        "month": 5,
+        "rainy_day_share": 0.26
+      },
+      {
+        "avg_high_c": 23.8,
+        "avg_low_c": 15.7,
+        "month": 6,
+        "rainy_day_share": 0.22
+      },
+      {
+        "avg_high_c": 23.8,
+        "avg_low_c": 15.6,
+        "month": 7,
+        "rainy_day_share": 0.25
+      },
+      {
+        "avg_high_c": 23.6,
+        "avg_low_c": 15.6,
+        "month": 8,
+        "rainy_day_share": 0.24
+      },
+      {
+        "avg_high_c": 18.5,
+        "avg_low_c": 9.4,
+        "month": 9,
+        "rainy_day_share": 0.27
+      },
+      {
+        "avg_high_c": 15.6,
+        "avg_low_c": 7.0,
+        "month": 10,
+        "rainy_day_share": 0.35
+      },
+      {
+        "avg_high_c": 9.7,
+        "avg_low_c": 1.4,
+        "month": 11,
+        "rainy_day_share": 0.37
+      },
+      {
+        "avg_high_c": 7.4,
+        "avg_low_c": -1.2,
+        "month": 12,
+        "rainy_day_share": 0.43
+      }
+    ],
+    "istanbul": [
+      {
+        "avg_high_c": 14.7,
+        "avg_low_c": 6.4,
+        "month": 1,
+        "rainy_day_share": 0.33
+      },
+      {
+        "avg_high_c": 15.9,
+        "avg_low_c": 8.0,
+        "month": 2,
+        "rainy_day_share": 0.26
+      },
+      {
+        "avg_high_c": 18.1,
+        "avg_low_c": 10.6,
+        "month": 3,
+        "rainy_day_share": 0.26
+      },
+      {
+        "avg_high_c": 21.9,
+        "avg_low_c": 14.1,
+        "month": 4,
+        "rainy_day_share": 0.2
+      },
+      {
+        "avg_high_c": 25.2,
+        "avg_low_c": 17.4,
+        "month": 5,
+        "rainy_day_share": 0.12
+      },
+      {
+        "avg_high_c": 27.7,
+        "avg_low_c": 19.0,
+        "month": 6,
+        "rainy_day_share": 0.09
+      },
+      {
+        "avg_high_c": 27.9,
+        "avg_low_c": 20.7,
+        "month": 7,
+        "rainy_day_share": 0.11
+      },
+      {
+        "avg_high_c": 27.5,
+        "avg_low_c": 19.2,
+        "month": 8,
+        "rainy_day_share": 0.14
+      },
+      {
+        "avg_high_c": 23.5,
+        "avg_low_c": 15.0,
+        "month": 9,
+        "rainy_day_share": 0.18
+      },
+      {
+        "avg_high_c": 19.9,
+        "avg_low_c": 11.3,
+        "month": 10,
+        "rainy_day_share": 0.21
+      },
+      {
+        "avg_high_c": 16.5,
+        "avg_low_c": 8.6,
+        "month": 11,
+        "rainy_day_share": 0.27
+      },
+      {
+        "avg_high_c": 14.3,
+        "avg_low_c": 6.5,
+        "month": 12,
+        "rainy_day_share": 0.31
+      }
+    ],
+    "lima": [
+      {
+        "avg_high_c": 24.4,
+        "avg_low_c": 18.9,
+        "month": 1,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 22.5,
+        "avg_low_c": 16.7,
+        "month": 2,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 22.5,
+        "avg_low_c": 16.1,
+        "month": 3,
+        "rainy_day_share": 0.03
+      },
+      {
+        "avg_high_c": 21.0,
+        "avg_low_c": 14.5,
+        "month": 4,
+        "rainy_day_share": 0.07
+      },
+      {
+        "avg_high_c": 20.6,
+        "avg_low_c": 14.7,
+        "month": 5,
+        "rainy_day_share": 0.16
+      },
+      {
+        "avg_high_c": 18.7,
+        "avg_low_c": 13.2,
+        "month": 6,
+        "rainy_day_share": 0.2
+      },
+      {
+        "avg_high_c": 18.6,
+        "avg_low_c": 11.9,
+        "month": 7,
+        "rainy_day_share": 0.2
+      },
+      {
+        "avg_high_c": 18.6,
+        "avg_low_c": 11.9,
+        "month": 8,
+        "rainy_day_share": 0.2
+      },
+      {
+        "avg_high_c": 19.8,
+        "avg_low_c": 13.7,
+        "month": 9,
+        "rainy_day_share": 0.16
+      },
+      {
+        "avg_high_c": 20.7,
+        "avg_low_c": 14.8,
+        "month": 10,
+        "rainy_day_share": 0.06
+      },
+      {
+        "avg_high_c": 21.8,
+        "avg_low_c": 14.9,
+        "month": 11,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 23.0,
+        "avg_low_c": 16.7,
+        "month": 12,
+        "rainy_day_share": 0.02
+      }
+    ],
+    "lisbon": [
+      {
+        "avg_high_c": 15.1,
+        "avg_low_c": 6.5,
+        "month": 1,
+        "rainy_day_share": 0.27
+      },
+      {
+        "avg_high_c": 15.1,
+        "avg_low_c": 7.5,
+        "month": 2,
+        "rainy_day_share": 0.26
+      },
+      {
+        "avg_high_c": 18.3,
+        "avg_low_c": 10.5,
+        "month": 3,
+        "rainy_day_share": 0.22
+      },
+      {
+        "avg_high_c": 21.8,
+        "avg_low_c": 13.5,
+        "month": 4,
+        "rainy_day_share": 0.21
+      },
+      {
+        "avg_high_c": 24.2,
+        "avg_low_c": 16.3,
+        "month": 5,
+        "rainy_day_share": 0.12
+      },
+      {
+        "avg_high_c": 27.8,
+        "avg_low_c": 19.5,
+        "month": 6,
+        "rainy_day_share": 0.1
+      },
+      {
+        "avg_high_c": 28.2,
+        "avg_low_c": 19.7,
+        "month": 7,
+        "rainy_day_share": 0.1
+      },
+      {
+        "avg_high_c": 27.3,
+        "avg_low_c": 19.0,
+        "month": 8,
+        "rainy_day_share": 0.09
+      },
+      {
+        "avg_high_c": 23.9,
+        "avg_low_c": 16.7,
+        "month": 9,
+        "rainy_day_share": 0.16
+      },
+      {
+        "avg_high_c": 22.1,
+        "avg_low_c": 14.6,
+        "month": 10,
+        "rainy_day_share": 0.18
+      },
+      {
+        "avg_high_c": 18.2,
+        "avg_low_c": 10.7,
+        "month": 11,
+        "rainy_day_share": 0.26
+      },
+      {
+        "avg_high_c": 16.0,
+        "avg_low_c": 7.6,
+        "month": 12,
+        "rainy_day_share": 0.26
+      }
+    ],
+    "marrakech": [
+      {
+        "avg_high_c": 22.2,
+        "avg_low_c": 15.3,
+        "month": 1,
+        "rainy_day_share": 0.09
+      },
+      {
+        "avg_high_c": 22.0,
+        "avg_low_c": 15.2,
+        "month": 2,
+        "rainy_day_share": 0.12
+      },
+      {
+        "avg_high_c": 26.4,
+        "avg_low_c": 18.2,
+        "month": 3,
+        "rainy_day_share": 0.09
+      },
+      {
+        "avg_high_c": 29.6,
+        "avg_low_c": 22.7,
+        "month": 4,
+        "rainy_day_share": 0.04
+      },
+      {
+        "avg_high_c": 32.9,
+        "avg_low_c": 25.2,
+        "month": 5,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 36.2,
+        "avg_low_c": 28.1,
+        "month": 6,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 37.8,
+        "avg_low_c": 30.4,
+        "month": 7,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 36.0,
+        "avg_low_c": 29.0,
+        "month": 8,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 33.8,
+        "avg_low_c": 25.6,
+        "month": 9,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 29.7,
+        "avg_low_c": 22.7,
+        "month": 10,
+        "rainy_day_share": 0.02
+      },
+      {
+        "avg_high_c": 25.1,
+        "avg_low_c": 17.3,
+        "month": 11,
+        "rainy_day_share": 0.06
+      },
+      {
+        "avg_high_c": 22.0,
+        "avg_low_c": 14.2,
+        "month": 12,
+        "rainy_day_share": 0.14
+      }
+    ],
+    "mexico-city": [
+      {
+        "avg_high_c": 5.7,
+        "avg_low_c": -1.7,
+        "month": 1,
+        "rainy_day_share": 0.47
+      },
+      {
+        "avg_high_c": 6.2,
+        "avg_low_c": -0.8,
+        "month": 2,
+        "rainy_day_share": 0.4
+      },
+      {
+        "avg_high_c": 9.3,
+        "avg_low_c": 1.9,
+        "month": 3,
+        "rainy_day_share": 0.39
+      },
+      {
+        "avg_high_c": 15.8,
+        "avg_low_c": 9.4,
+        "month": 4,
+        "rainy_day_share": 0.33
+      },
+      {
+        "avg_high_c": 18.3,
+        "avg_low_c": 10.9,
+        "month": 5,
+        "rainy_day_share": 0.32
+      },
+      {
+        "avg_high_c": 22.8,
+        "avg_low_c": 15.4,
+        "month": 6,
+        "rainy_day_share": 0.25
+      },
+      {
+        "avg_high_c": 24.4,
+        "avg_low_c": 18.2,
+        "month": 7,
+        "rainy_day_share": 0.25
+      },
+      {
+        "avg_high_c": 21.8,
+        "avg_low_c": 15.9,
+        "month": 8,
+        "rainy_day_share": 0.28
+      },
+      {
+        "avg_high_c": 19.3,
+        "avg_low_c": 12.0,
+        "month": 9,
+        "rainy_day_share": 0.25
+      },
+      {
+        "avg_high_c": 13.9,
+        "avg_low_c": 7.6,
+        "month": 10,
+        "rainy_day_share": 0.35
+      },
+      {
+        "avg_high_c": 10.4,
+        "avg_low_c": 3.8,
+        "month": 11,
+        "rainy_day_share": 0.41
+      },
+      {
+        "avg_high_c": 7.6,
+        "avg_low_c": 0.5,
+        "month": 12,
+        "rainy_day_share": 0.42
+      }
+    ],
+    "nairobi": [
+      {
+        "avg_high_c": 33.9,
+        "avg_low_c": 28.2,
+        "month": 1,
+        "rainy_day_share": 0.26
+      },
+      {
+        "avg_high_c": 32.8,
+        "avg_low_c": 26.6,
+        "month": 2,
+        "rainy_day_share": 0.26
+      },
+      {
+        "avg_high_c": 33.0,
+        "avg_low_c": 27.7,
+        "month": 3,
+        "rainy_day_share": 0.27
+      },
+      {
+        "avg_high_c": 30.8,
+        "avg_low_c": 24.5,
+        "month": 4,
+        "rainy_day_share": 0.35
+      },
+      {
+        "avg_high_c": 28.9,
+        "avg_low_c": 23.6,
+        "month": 5,
+        "rainy_day_share": 0.4
+      },
+      {
+        "avg_high_c": 29.0,
+        "avg_low_c": 24.0,
+        "month": 6,
+        "rainy_day_share": 0.43
+      },
+      {
+        "avg_high_c": 29.7,
+        "avg_low_c": 23.8,
+        "month": 7,
+        "rainy_day_share": 0.42
+      },
+      {
+        "avg_high_c": 28.2,
+        "avg_low_c": 22.3,
+        "month": 8,
+        "rainy_day_share": 0.41
+      },
+      {
+        "avg_high_c": 29.9,
+        "avg_low_c": 24.3,
+        "month": 9,
+        "rainy_day_share": 0.42
+      },
+      {
+        "avg_high_c": 31.0,
+        "avg_low_c": 24.8,
+        "month": 10,
+        "rainy_day_share": 0.38
+      },
+      {
+        "avg_high_c": 32.9,
+        "avg_low_c": 27.7,
+        "month": 11,
+        "rainy_day_share": 0.27
+      },
+      {
+        "avg_high_c": 32.5,
+        "avg_low_c": 26.5,
+        "month": 12,
+        "rainy_day_share": 0.27
+      }
+    ],
+    "new-york": [
+      {
+        "avg_high_c": 6.7,
+        "avg_low_c": -1.1,
+        "month": 1,
+        "rainy_day_share": 0.46
+      },
+      {
+        "avg_high_c": 6.1,
+        "avg_low_c": -2.1,
+        "month": 2,
+        "rainy_day_share": 0.42
+      },
+      {
+        "avg_high_c": 11.3,
+        "avg_low_c": 3.7,
+        "month": 3,
+        "rainy_day_share": 0.4
+      },
+      {
+        "avg_high_c": 16.0,
+        "avg_low_c": 7.7,
+        "month": 4,
+        "rainy_day_share": 0.37
+      },
+      {
+        "avg_high_c": 19.6,
+        "avg_low_c": 12.0,
+        "month": 5,
+        "rainy_day_share": 0.27
+      },
+      {
+        "avg_high_c": 23.2,
+        "avg_low_c": 14.9,
+        "month": 6,
+        "rainy_day_share": 0.24
+      },
+      {
+        "avg_high_c": 24.3,
+        "avg_low_c": 17.0,
+        "month": 7,
+        "rainy_day_share": 0.23
+      },
+      {
+        "avg_high_c": 22.3,
+        "avg_low_c": 14.7,
+        "month": 8,
+        "rainy_day_share": 0.21
+      },
+      {
+        "avg_high_c": 19.7,
+        "avg_low_c": 11.6,
+        "month": 9,
+        "rainy_day_share": 0.24
+      },
+      {
+        "avg_high_c": 15.1,
+        "avg_low_c": 7.5,
+        "month": 10,
+        "rainy_day_share": 0.34
+      },
+      {
+        "avg_high_c": 10.5,
+        "avg_low_c": 3.2,
+        "month": 11,
+        "rainy_day_share": 0.41
+      },
+      {
+        "avg_high_c": 7.1,
+        "avg_low_c": -1.0,
+        "month": 12,
+        "rainy_day_share": 0.38
+      }
+    ],
+    "paris": [
+      {
+        "avg_high_c": 6.6,
+        "avg_low_c": -1.4,
+        "month": 1,
+        "rainy_day_share": 0.43
+      },
+      {
+        "avg_high_c": 6.9,
+        "avg_low_c": -1.5,
+        "month": 2,
+        "rainy_day_share": 0.39
+      },
+      {
+        "avg_high_c": 9.6,
+        "avg_low_c": 0.7,
+        "month": 3,
+        "rainy_day_share": 0.34
+      },
+      {
+        "avg_high_c": 14.8,
+        "avg_low_c": 6.2,
+        "month": 4,
+        "rainy_day_share": 0.36
+      },
+      {
+        "avg_high_c": 19.5,
+        "avg_low_c": 10.3,
+        "month": 5,
+        "rainy_day_share": 0.28
+      },
+      {
+        "avg_high_c": 23.8,
+        "avg_low_c": 15.6,
+        "month": 6,
+        "rainy_day_share": 0.28
+      },
+      {
+        "avg_high_c": 23.0,
+        "avg_low_c": 14.5,
+        "month": 7,
+        "rainy_day_share": 0.23
+      },
+      {
+        "avg_high_c": 23.3,
+        "avg_low_c": 14.6,
+        "month": 8,
+        "rainy_day_share": 0.25
+      },
+      {
+        "avg_high_c": 19.8,
+        "avg_low_c": 11.0,
+        "month": 9,
+        "rainy_day_share": 0.3
+      },
+      {
+        "avg_high_c": 14.3,
+        "avg_low_c": 5.7,
+        "month": 10,
+        "rainy_day_share": 0.31
+      },
+      {
+        "avg_high_c": 11.5,
+        "avg_low_c": 3.4,
+        "month": 11,
+        "rainy_day_share": 0.4
+      },
+      {
+        "avg_high_c": 6.4,
+        "avg_low_c": -2.4,
+        "month": 12,
+        "rainy_day_share": 0.43
+      }
+    ],
+    "prague": [
+      {
+        "avg_high_c": 5.1,
+        "avg_low_c": -2.9,
+        "month": 1,
+        "rainy_day_share": 0.4
+      },
+      {
+        "avg_high_c": 6.8,
+        "avg_low_c": -1.1,
+        "month": 2,
+        "rainy_day_share": 0.39
+      },
+      {
+        "avg_high_c": 10.9,
+        "avg_low_c": 2.7,
+        "month": 3,
+        "rainy_day_share": 0.41
+      },
+      {
+        "avg_high_c": 14.5,
+        "avg_low_c": 5.4,
+        "month": 4,
+        "rainy_day_share": 0.36
+      },
+      {
+        "avg_high_c": 19.6,
+        "avg_low_c": 10.8,
+        "month": 5,
+        "rainy_day_share": 0.27
+      },
+      {
+        "avg_high_c": 23.8,
+        "avg_low_c": 15.7,
+        "month": 6,
+        "rainy_day_share": 0.24
+      },
+      {
+        "avg_high_c": 24.8,
+        "avg_low_c": 16.0,
+        "month": 7,
+        "rainy_day_share": 0.19
+      },
+      {
+        "avg_high_c": 22.4,
+        "avg_low_c": 13.2,
+        "month": 8,
+        "rainy_day_share": 0.27
+      },
+      {
+        "avg_high_c": 20.3,
+        "avg_low_c": 11.2,
+        "month": 9,
+        "rainy_day_share": 0.3
+      },
+      {
+        "avg_high_c": 15.9,
+        "avg_low_c": 6.9,
+        "month": 10,
+        "rainy_day_share": 0.36
+      },
+      {
+        "avg_high_c": 9.8,
+        "avg_low_c": 1.9,
+        "month": 11,
+        "rainy_day_share": 0.36
+      },
+      {
+        "avg_high_c": 7.8,
+        "avg_low_c": -1.0,
+        "month": 12,
+        "rainy_day_share": 0.42
+      }
+    ],
+    "reykjavik": [
+      {
+        "avg_high_c": 2.4,
+        "avg_low_c": -7.2,
+        "month": 1,
+        "rainy_day_share": 0.49
+      },
+      {
+        "avg_high_c": 2.5,
+        "avg_low_c": -7.6,
+        "month": 2,
+        "rainy_day_share": 0.47
+      },
+      {
+        "avg_high_c": 3.6,
+        "avg_low_c": -6.3,
+        "month": 3,
+        "rainy_day_share": 0.47
+      },
+      {
+        "avg_high_c": 7.3,
+        "avg_low_c": -2.2,
+        "month": 4,
+        "rainy_day_share": 0.4
+      },
+      {
+        "avg_high_c": 9.6,
+        "avg_low_c": 0.2,
+        "month": 5,
+        "rainy_day_share": 0.37
+      },
+      {
+        "avg_high_c": 11.2,
+        "avg_low_c": 1.1,
+        "month": 6,
+        "rainy_day_share": 0.31
+      },
+      {
+        "avg_high_c": 12.3,
+        "avg_low_c": 2.7,
+        "month": 7,
+        "rainy_day_share": 0.3
+      },
+      {
+        "avg_high_c": 12.3,
+        "avg_low_c": 2.6,
+        "month": 8,
+        "rainy_day_share": 0.34
+      },
+      {
+        "avg_high_c": 8.7,
+        "avg_low_c": -0.3,
+        "month": 9,
+        "rainy_day_share": 0.35
+      },
+      {
+        "avg_high_c": 6.9,
+        "avg_low_c": -2.2,
+        "month": 10,
+        "rainy_day_share": 0.43
+      },
+      {
+        "avg_high_c": 3.6,
+        "avg_low_c": -5.8,
+        "month": 11,
+        "rainy_day_share": 0.42
+      },
+      {
+        "avg_high_c": 3.3,
+        "avg_low_c": -5.5,
+        "month": 12,
+        "rainy_day_share": 0.5
+      }
+    ],
+    "rome": [
+      {
+        "avg_high_c": 13.7,
+        "avg_low_c": 5.3,
+        "month": 1,
+        "rainy_day_share": 0.34
+      },
+      {
+        "avg_high_c": 14.2,
+        "avg_low_c": 5.7,
+        "month": 2,
+        "rainy_day_share": 0.31
+      },
+      {
+        "avg_high_c": 18.4,
+        "avg_low_c": 9.7,
+        "month": 3,
+        "rainy_day_share": 0.23
+      },
+      {
+        "avg_high_c": 19.9,
+        "avg_low_c": 12.3,
+        "month": 4,
+        "rainy_day_share": 0.2
+      },
+      {
+        "avg_high_c": 25.4,
+        "avg_low_c": 18.1,
+        "month": 5,
+        "rainy_day_share": 0.13
+      },
+      {
+        "avg_high_c": 26.2,
+        "avg_low_c": 18.2,
+        "month": 6,
+        "rainy_day_share": 0.08
+      },
+      {
+        "avg_high_c": 29.0,
+        "avg_low_c": 21.7,
+        "month": 7,
+        "rainy_day_share": 0.13
+      },
+      {
+        "avg_high_c": 26.5,
+        "avg_low_c": 18.8,
+        "month": 8,
+        "rainy_day_share": 0.07
+      },
+      {
+        "avg_high_c": 23.6,
+        "avg_low_c": 16.2,
+        "month": 9,
+        "rainy_day_share": 0.11
+      },
+      {
+        "avg_high_c": 21.2,
+        "avg_low_c": 12.4,
+        "month": 10,
+        "rainy_day_share": 0.2
+      },
+      {
+        "avg_high_c": 17.9,
+        "avg_low_c": 9.1,
+        "month": 11,
+        "rainy_day_share": 0.28
+      },
+      {
+        "avg_high_c": 14.1,
+        "avg_low_c": 5.8,
+        "month": 12,
+        "rainy_day_share": 0.29
+      }
+    ],
+    "seoul": [
+      {
+        "avg_high_c": 6.7,
+        "avg_low_c": -1.4,
+        "month": 1,
+        "rainy_day_share": 0.46
+      },
+      {
+        "avg_high_c": 8.3,
+        "avg_low_c": 0.2,
+        "month": 2,
+        "rainy_day_share": 0.46
+      },
+      {
+        "avg_high_c": 11.3,
+        "avg_low_c": 3.5,
+        "month": 3,
+        "rainy_day_share": 0.34
+      },
+      {
+        "avg_high_c": 16.2,
+        "avg_low_c": 8.8,
+        "month": 4,
+        "rainy_day_share": 0.31
+      },
+      {
+        "avg_high_c": 19.2,
+        "avg_low_c": 11.8,
+        "month": 5,
+        "rainy_day_share": 0.26
+      },
+      {
+        "avg_high_c": 21.6,
+        "avg_low_c": 13.6,
+        "month": 6,
+        "rainy_day_share": 0.21
+      },
+      {
+        "avg_high_c": 23.0,
+        "avg_low_c": 14.8,
+        "month": 7,
+        "rainy_day_share": 0.23
+      },
+      {
+        "avg_high_c": 22.9,
+        "avg_low_c": 15.7,
+        "month": 8,
+        "rainy_day_share": 0.22
+      },
+      {
+        "avg_high_c": 19.0,
+        "avg_low_c": 11.7,
+        "month": 9,
+        "rainy_day_share": 0.27
+      },
+      {
+        "avg_high_c": 14.8,
+        "avg_low_c": 6.4,
+        "month": 10,
+        "rainy_day_share": 0.33
+      },
+      {
+        "avg_high_c": 11.7,
+        "avg_low_c": 4.0,
+        "month": 11,
+        "rainy_day_share": 0.35
+      },
+      {
+        "avg_high_c": 7.6,
+        "avg_low_c": -0.5,
+        "month": 12,
+        "rainy_day_share": 0.39
+      }
+    ],
+    "singapore": [
+      {
+        "avg_high_c": 29.2,
+        "avg_low_c": 23.3,
+        "month": 1,
+        "rainy_day_share": 0.44
+      },
+      {
+        "avg_high_c": 30.3,
+        "avg_low_c": 24.9,
+        "month": 2,
+        "rainy_day_share": 0.47
+      },
+      {
+        "avg_high_c": 29.8,
+        "avg_low_c": 23.7,
+        "month": 3,
+        "rainy_day_share": 0.44
+      },
+      {
+        "avg_high_c": 32.0,
+        "avg_low_c": 26.7,
+        "month": 4,
+        "rainy_day_share": 0.34
+      },
+      {
+        "avg_high_c": 31.9,
+        "avg_low_c": 26.2,
+        "month": 5,
+        "rainy_day_share": 0.31
+      },
+      {
+        "avg_high_c": 33.7,
+        "avg_low_c": 28.1,
+        "month": 6,
+        "rainy_day_share": 0.3
+      },
+      {
+        "avg_high_c": 33.9,
+        "avg_low_c": 28.2,
+        "month": 7,
+        "rainy_day_share": 0.24
+      },
+      {
+        "avg_high_c": 33.5,
+        "avg_low_c": 28.2,
+        "month": 8,
+        "rainy_day_share": 0.23
+      },
+      {
+        "avg_high_c": 32.9,
+        "avg_low_c": 27.1,
+        "month": 9,
+        "rainy_day_share": 0.33
+      },
+      {
+        "avg_high_c": 31.1,
+        "avg_low_c": 25.5,
+        "month": 10,
+        "rainy_day_share": 0.37
+      },
+      {
+        "avg_high_c": 29.5,
+        "avg_low_c": 24.3,
+        "month": 11,
+        "rainy_day_share": 0.42
+      },
+      {
+        "avg_high_c": 28.7,
+        "avg_low_c": 23.6,
+        "month": 12,
+        "rainy_day_share": 0.44
+      }
+    ],
+    "sintra": [
+      {
+        "avg_high_c": 12.8,
+        "avg_low_c": 5.0,
+        "month": 1,
+        "rainy_day_share": 0.34
+      },
+      {
+        "avg_high_c": 15.6,
+        "avg_low_c": 7.3,
+        "month": 2,
+        "rainy_day_share": 0.28
+      },
+      {
+        "avg_high_c": 18.2,
+        "avg_low_c": 10.8,
+        "month": 3,
+        "rainy_day_share": 0.28
+      },
+      {
+        "avg_high_c": 21.7,
+        "avg_low_c": 14.0,
+        "month": 4,
+        "rainy_day_share": 0.23
+      },
+      {
+        "avg_high_c": 24.7,
+        "avg_low_c": 16.5,
+        "month": 5,
+        "rainy_day_share": 0.14
+      },
+      {
+        "avg_high_c": 27.4,
+        "avg_low_c": 19.2,
+        "month": 6,
+        "rainy_day_share": 0.11
+      },
+      {
+        "avg_high_c": 28.3,
+        "avg_low_c": 21.0,
+        "month": 7,
+        "rainy_day_share": 0.1
+      },
+      {
+        "avg_high_c": 27.1,
+        "avg_low_c": 20.1,
+        "month": 8,
+        "rainy_day_share": 0.07
+      },
+      {
+        "avg_high_c": 24.0,
+        "avg_low_c": 16.5,
+        "month": 9,
+        "rainy_day_share": 0.15
+      },
+      {
+        "avg_high_c": 21.6,
+        "avg_low_c": 14.5,
+        "month": 10,
+        "rainy_day_share": 0.21
+      },
+      {
+        "avg_high_c": 18.4,
+        "avg_low_c": 9.8,
+        "month": 11,
+        "rainy_day_share": 0.27
+      },
+      {
+        "avg_high_c": 14.0,
+        "avg_low_c": 5.6,
+        "month": 12,
+        "rainy_day_share": 0.29
+      }
+    ],
+    "tokyo": [
+      {
+        "avg_high_c": 5.8,
+        "avg_low_c": -2.4,
+        "month": 1,
+        "rainy_day_share": 0.4
+      },
+      {
+        "avg_high_c": 8.3,
+        "avg_low_c": 1.3,
+        "month": 2,
+        "rainy_day_share": 0.4
+      },
+      {
+        "avg_high_c": 11.3,
+        "avg_low_c": 3.2,
+        "month": 3,
+        "rainy_day_share": 0.38
+      },
+      {
+        "avg_high_c": 14.6,
+        "avg_low_c": 7.3,
+        "month": 4,
+        "rainy_day_share": 0.31
+      },
+      {
+        "avg_high_c": 20.5,
+        "avg_low_c": 13.0,
+        "month": 5,
+        "rainy_day_share": 0.3
+      },
+      {
+        "avg_high_c": 22.2,
+        "avg_low_c": 14.5,
+        "month": 6,
+        "rainy_day_share": 0.26
+      },
+      {
+        "avg_high_c": 24.9,
+        "avg_low_c": 18.0,
+        "month": 7,
+        "rainy_day_share": 0.2
+      },
+      {
+        "avg_high_c": 22.4,
+        "avg_low_c": 14.7,
+        "month": 8,
+        "rainy_day_share": 0.26
+      },
+      {
+        "avg_high_c": 18.4,
+        "avg_low_c": 11.1,
+        "month": 9,
+        "rainy_day_share": 0.27
+      },
+      {
+        "avg_high_c": 15.5,
+        "avg_low_c": 7.4,
+        "month": 10,
+        "rainy_day_share": 0.31
+      },
+      {
+        "avg_high_c": 11.1,
+        "avg_low_c": 3.7,
+        "month": 11,
+        "rainy_day_share": 0.41
+      },
+      {
+        "avg_high_c": 6.0,
+        "avg_low_c": -1.5,
+        "month": 12,
+        "rainy_day_share": 0.42
+      }
+    ]
+  },
+  "seed": "trip-planner-v1"
+}

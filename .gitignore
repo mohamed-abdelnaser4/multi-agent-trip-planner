@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+.env.local
+infra/*.parameters.json
+!infra/main.parameters.example.json
+evals/results/
+*.egg-info/
+dist/
+build/
+.DS_Store

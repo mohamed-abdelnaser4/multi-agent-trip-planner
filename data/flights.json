@@ -1,0 +1,2192 @@
+{
+  "routes": [
+    {
+      "base_price_usd": 329.0,
+      "destination": "lisbon",
+      "distance_km": 3796.5,
+      "duration_min": 371,
+      "id": "cairo-lisbon",
+      "origin": "cairo",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 270.39,
+      "destination": "barcelona",
+      "distance_km": 2893.5,
+      "duration_min": 296,
+      "id": "cairo-barcelona",
+      "origin": "cairo",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 256.85,
+      "destination": "rome",
+      "distance_km": 2132.7,
+      "duration_min": 232,
+      "id": "cairo-rome",
+      "origin": "cairo",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 296.78,
+      "destination": "paris",
+      "distance_km": 3211.0,
+      "duration_min": 322,
+      "id": "cairo-paris",
+      "origin": "cairo",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 264.06,
+      "destination": "berlin",
+      "distance_km": 2892.7,
+      "duration_min": 296,
+      "id": "cairo-berlin",
+      "origin": "cairo",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 251.28,
+      "destination": "prague",
+      "distance_km": 2634.0,
+      "duration_min": 274,
+      "id": "cairo-prague",
+      "origin": "cairo",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 181.36,
+      "destination": "athens",
+      "distance_km": 1121.0,
+      "duration_min": 148,
+      "id": "cairo-athens",
+      "origin": "cairo",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 193.01,
+      "destination": "istanbul",
+      "distance_km": 1236.7,
+      "duration_min": 158,
+      "id": "cairo-istanbul",
+      "origin": "cairo",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 351.38,
+      "destination": "marrakech",
+      "distance_km": 3730.6,
+      "duration_min": 365,
+      "id": "cairo-marrakech",
+      "origin": "cairo",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 249.15,
+      "destination": "dubai",
+      "distance_km": 2423.0,
+      "duration_min": 256,
+      "id": "cairo-dubai",
+      "origin": "cairo",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 623.2,
+      "destination": "tokyo",
+      "distance_km": 9564.8,
+      "duration_min": 962,
+      "id": "cairo-tokyo",
+      "origin": "cairo",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 509.14,
+      "destination": "bangkok",
+      "distance_km": 7268.3,
+      "duration_min": 770,
+      "id": "cairo-bangkok",
+      "origin": "cairo",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 517.4,
+      "destination": "singapore",
+      "distance_km": 8259.9,
+      "duration_min": 853,
+      "id": "cairo-singapore",
+      "origin": "cairo",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 620.72,
+      "destination": "denpasar",
+      "distance_km": 9915.4,
+      "duration_min": 881,
+      "id": "cairo-denpasar",
+      "origin": "cairo",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 576.51,
+      "destination": "seoul",
+      "distance_km": 8485.7,
+      "duration_min": 762,
+      "id": "cairo-seoul",
+      "origin": "cairo",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 561.43,
+      "destination": "new-york",
+      "distance_km": 9023.1,
+      "duration_min": 916,
+      "id": "cairo-new-york",
+      "origin": "cairo",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 757.26,
+      "destination": "mexico-city",
+      "distance_km": 12369.2,
+      "duration_min": 1195,
+      "id": "cairo-mexico-city",
+      "origin": "cairo",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 768.07,
+      "destination": "lima",
+      "distance_km": 12422.6,
+      "duration_min": 1200,
+      "id": "cairo-lima",
+      "origin": "cairo",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 504.9,
+      "destination": "cape-town",
+      "distance_km": 7238.4,
+      "duration_min": 768,
+      "id": "cairo-cape-town",
+      "origin": "cairo",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 317.4,
+      "destination": "nairobi",
+      "distance_km": 3533.7,
+      "duration_min": 349,
+      "id": "cairo-nairobi",
+      "origin": "cairo",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 375.58,
+      "destination": "reykjavik",
+      "distance_km": 5272.0,
+      "duration_min": 494,
+      "id": "cairo-reykjavik",
+      "origin": "cairo",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 368.28,
+      "destination": "sintra",
+      "distance_km": 3818.5,
+      "duration_min": 373,
+      "id": "cairo-sintra",
+      "origin": "cairo",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 276.32,
+      "destination": "hallstatt",
+      "distance_km": 2461.3,
+      "duration_min": 260,
+      "id": "cairo-hallstatt",
+      "origin": "cairo",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 312.57,
+      "destination": "chefchaouen",
+      "distance_km": 3447.6,
+      "duration_min": 342,
+      "id": "cairo-chefchaouen",
+      "origin": "cairo",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 188.99,
+      "destination": "lisbon",
+      "distance_km": 1585.4,
+      "duration_min": 187,
+      "id": "london-lisbon",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 182.15,
+      "destination": "barcelona",
+      "distance_km": 1138.9,
+      "duration_min": 149,
+      "id": "london-barcelona",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 197.55,
+      "destination": "rome",
+      "distance_km": 1434.5,
+      "duration_min": 174,
+      "id": "london-rome",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 133.0,
+      "destination": "paris",
+      "distance_km": 343.5,
+      "duration_min": 83,
+      "id": "london-paris",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 149.32,
+      "destination": "berlin",
+      "distance_km": 931.3,
+      "duration_min": 132,
+      "id": "london-berlin",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 201.11,
+      "destination": "prague",
+      "distance_km": 1034.6,
+      "duration_min": 141,
+      "id": "london-prague",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 228.33,
+      "destination": "athens",
+      "distance_km": 2392.4,
+      "duration_min": 254,
+      "id": "london-athens",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 266.09,
+      "destination": "istanbul",
+      "distance_km": 2501.0,
+      "duration_min": 263,
+      "id": "london-istanbul",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 306.7,
+      "destination": "cairo",
+      "distance_km": 3512.2,
+      "duration_min": 347,
+      "id": "london-cairo",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 237.46,
+      "destination": "marrakech",
+      "distance_km": 2302.2,
+      "duration_min": 246,
+      "id": "london-marrakech",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 403.28,
+      "destination": "dubai",
+      "distance_km": 5474.0,
+      "duration_min": 511,
+      "id": "london-dubai",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 619.49,
+      "destination": "tokyo",
+      "distance_km": 9559.5,
+      "duration_min": 851,
+      "id": "london-tokyo",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 612.23,
+      "destination": "bangkok",
+      "distance_km": 9531.4,
+      "duration_min": 849,
+      "id": "london-bangkok",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 688.34,
+      "destination": "singapore",
+      "distance_km": 10848.1,
+      "duration_min": 1069,
+      "id": "london-singapore",
+      "origin": "london",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 781.4,
+      "destination": "denpasar",
+      "distance_km": 12498.9,
+      "duration_min": 1206,
+      "id": "london-denpasar",
+      "origin": "london",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 574.09,
+      "destination": "seoul",
+      "distance_km": 8857.0,
+      "duration_min": 903,
+      "id": "london-seoul",
+      "origin": "london",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 385.97,
+      "destination": "new-york",
+      "distance_km": 5570.4,
+      "duration_min": 519,
+      "id": "london-new-york",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 554.98,
+      "destination": "mexico-city",
+      "distance_km": 8928.5,
+      "duration_min": 799,
+      "id": "london-mexico-city",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 655.02,
+      "destination": "lima",
+      "distance_km": 10170.4,
+      "duration_min": 902,
+      "id": "london-lima",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 592.15,
+      "destination": "cape-town",
+      "distance_km": 9670.7,
+      "duration_min": 860,
+      "id": "london-cape-town",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 440.44,
+      "destination": "nairobi",
+      "distance_km": 6820.5,
+      "duration_min": 623,
+      "id": "london-nairobi",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 225.74,
+      "destination": "reykjavik",
+      "distance_km": 1889.5,
+      "duration_min": 212,
+      "id": "london-reykjavik",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 201.56,
+      "destination": "sintra",
+      "distance_km": 1586.0,
+      "duration_min": 187,
+      "id": "london-sintra",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 207.18,
+      "destination": "hallstatt",
+      "distance_km": 1084.9,
+      "duration_min": 145,
+      "id": "london-hallstatt",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 223.44,
+      "destination": "chefchaouen",
+      "distance_km": 1862.7,
+      "duration_min": 210,
+      "id": "london-chefchaouen",
+      "origin": "london",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 410.05,
+      "destination": "lisbon",
+      "distance_km": 6133.8,
+      "duration_min": 676,
+      "id": "dubai-lisbon",
+      "origin": "dubai",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 393.66,
+      "destination": "barcelona",
+      "distance_km": 5164.0,
+      "duration_min": 485,
+      "id": "dubai-barcelona",
+      "origin": "dubai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 381.51,
+      "destination": "rome",
+      "distance_km": 4320.5,
+      "duration_min": 415,
+      "id": "dubai-rome",
+      "origin": "dubai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 394.45,
+      "destination": "paris",
+      "distance_km": 5247.3,
+      "duration_min": 492,
+      "id": "dubai-paris",
+      "origin": "dubai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 403.02,
+      "destination": "berlin",
+      "distance_km": 4625.0,
+      "duration_min": 440,
+      "id": "dubai-berlin",
+      "origin": "dubai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 385.95,
+      "destination": "prague",
+      "distance_km": 4449.3,
+      "duration_min": 425,
+      "id": "dubai-prague",
+      "origin": "dubai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 312.83,
+      "destination": "athens",
+      "distance_km": 3286.6,
+      "duration_min": 328,
+      "id": "dubai-athens",
+      "origin": "dubai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 289.73,
+      "destination": "istanbul",
+      "distance_km": 2994.7,
+      "duration_min": 304,
+      "id": "dubai-istanbul",
+      "origin": "dubai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 268.99,
+      "destination": "cairo",
+      "distance_km": 2423.0,
+      "duration_min": 256,
+      "id": "dubai-cairo",
+      "origin": "dubai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 447.96,
+      "destination": "marrakech",
+      "distance_km": 6144.9,
+      "duration_min": 677,
+      "id": "dubai-marrakech",
+      "origin": "dubai",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 539.42,
+      "destination": "tokyo",
+      "distance_km": 7933.6,
+      "duration_min": 826,
+      "id": "dubai-tokyo",
+      "origin": "dubai",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 417.71,
+      "destination": "bangkok",
+      "distance_km": 4884.5,
+      "duration_min": 462,
+      "id": "dubai-bangkok",
+      "origin": "dubai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 425.23,
+      "destination": "singapore",
+      "distance_km": 5837.2,
+      "duration_min": 541,
+      "id": "dubai-singapore",
+      "origin": "dubai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 496.99,
+      "destination": "denpasar",
+      "distance_km": 7497.2,
+      "duration_min": 679,
+      "id": "dubai-denpasar",
+      "origin": "dubai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 464.68,
+      "destination": "seoul",
+      "distance_km": 6783.8,
+      "duration_min": 730,
+      "id": "dubai-seoul",
+      "origin": "dubai",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 702.83,
+      "destination": "new-york",
+      "distance_km": 11008.9,
+      "duration_min": 972,
+      "id": "dubai-new-york",
+      "origin": "dubai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 887.47,
+      "destination": "mexico-city",
+      "distance_km": 14332.4,
+      "duration_min": 1249,
+      "id": "dubai-mexico-city",
+      "origin": "dubai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 904.28,
+      "destination": "lima",
+      "distance_km": 14811.1,
+      "duration_min": 1399,
+      "id": "dubai-lima",
+      "origin": "dubai",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 505.2,
+      "destination": "cape-town",
+      "distance_km": 7639.2,
+      "duration_min": 801,
+      "id": "dubai-cape-town",
+      "origin": "dubai",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 339.01,
+      "destination": "nairobi",
+      "distance_km": 3552.6,
+      "duration_min": 351,
+      "id": "dubai-nairobi",
+      "origin": "dubai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 476.59,
+      "destination": "reykjavik",
+      "distance_km": 6886.6,
+      "duration_min": 628,
+      "id": "dubai-reykjavik",
+      "origin": "dubai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 418.12,
+      "destination": "sintra",
+      "distance_km": 6154.4,
+      "duration_min": 677,
+      "id": "dubai-sintra",
+      "origin": "dubai",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 406.85,
+      "destination": "hallstatt",
+      "distance_km": 4401.7,
+      "duration_min": 421,
+      "id": "dubai-hallstatt",
+      "origin": "dubai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 428.04,
+      "destination": "chefchaouen",
+      "distance_km": 5835.6,
+      "duration_min": 541,
+      "id": "dubai-chefchaouen",
+      "origin": "dubai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 380.44,
+      "destination": "lisbon",
+      "distance_km": 5422.5,
+      "duration_min": 506,
+      "id": "new-york-lisbon",
+      "origin": "new-york",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 405.49,
+      "destination": "barcelona",
+      "distance_km": 6166.1,
+      "duration_min": 678,
+      "id": "new-york-barcelona",
+      "origin": "new-york",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 464.29,
+      "destination": "rome",
+      "distance_km": 6890.8,
+      "duration_min": 739,
+      "id": "new-york-rome",
+      "origin": "new-york",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 396.42,
+      "destination": "paris",
+      "distance_km": 5837.4,
+      "duration_min": 541,
+      "id": "new-york-paris",
+      "origin": "new-york",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 437.58,
+      "destination": "berlin",
+      "distance_km": 6385.2,
+      "duration_min": 697,
+      "id": "new-york-berlin",
+      "origin": "new-york",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 470.83,
+      "destination": "prague",
+      "distance_km": 6572.8,
+      "duration_min": 712,
+      "id": "new-york-prague",
+      "origin": "new-york",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 506.25,
+      "destination": "athens",
+      "distance_km": 7926.2,
+      "duration_min": 825,
+      "id": "new-york-athens",
+      "origin": "new-york",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 527.09,
+      "destination": "istanbul",
+      "distance_km": 8070.3,
+      "duration_min": 727,
+      "id": "new-york-istanbul",
+      "origin": "new-york",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 593.87,
+      "destination": "cairo",
+      "distance_km": 9023.1,
+      "duration_min": 916,
+      "id": "new-york-cairo",
+      "origin": "new-york",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 402.26,
+      "destination": "marrakech",
+      "distance_km": 5872.2,
+      "duration_min": 544,
+      "id": "new-york-marrakech",
+      "origin": "new-york",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 687.37,
+      "destination": "dubai",
+      "distance_km": 11008.9,
+      "duration_min": 972,
+      "id": "new-york-dubai",
+      "origin": "new-york",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 684.46,
+      "destination": "tokyo",
+      "distance_km": 10850.0,
+      "duration_min": 1069,
+      "id": "new-york-tokyo",
+      "origin": "new-york",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 866.22,
+      "destination": "bangkok",
+      "distance_km": 13931.9,
+      "duration_min": 1215,
+      "id": "new-york-bangkok",
+      "origin": "new-york",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 933.88,
+      "destination": "singapore",
+      "distance_km": 15333.1,
+      "duration_min": 1332,
+      "id": "new-york-singapore",
+      "origin": "new-york",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 994.27,
+      "destination": "denpasar",
+      "distance_km": 16335.4,
+      "duration_min": 1526,
+      "id": "new-york-denpasar",
+      "origin": "new-york",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 699.02,
+      "destination": "seoul",
+      "distance_km": 11052.4,
+      "duration_min": 1086,
+      "id": "new-york-seoul",
+      "origin": "new-york",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 332.74,
+      "destination": "mexico-city",
+      "distance_km": 3358.9,
+      "duration_min": 334,
+      "id": "new-york-mexico-city",
+      "origin": "new-york",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 398.44,
+      "destination": "lima",
+      "distance_km": 5874.9,
+      "duration_min": 544,
+      "id": "new-york-lima",
+      "origin": "new-york",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 757.18,
+      "destination": "cape-town",
+      "distance_km": 12564.4,
+      "duration_min": 1102,
+      "id": "new-york-cape-town",
+      "origin": "new-york",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 756.01,
+      "destination": "nairobi",
+      "distance_km": 11843.3,
+      "duration_min": 1041,
+      "id": "new-york-nairobi",
+      "origin": "new-york",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 354.87,
+      "destination": "reykjavik",
+      "distance_km": 4203.4,
+      "duration_min": 405,
+      "id": "new-york-reykjavik",
+      "origin": "new-york",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 404.58,
+      "destination": "sintra",
+      "distance_km": 5399.1,
+      "duration_min": 504,
+      "id": "new-york-sintra",
+      "origin": "new-york",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 443.67,
+      "destination": "hallstatt",
+      "distance_km": 6655.3,
+      "duration_min": 719,
+      "id": "new-york-hallstatt",
+      "origin": "new-york",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 416.19,
+      "destination": "chefchaouen",
+      "distance_km": 5904.8,
+      "duration_min": 547,
+      "id": "new-york-chefchaouen",
+      "origin": "new-york",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 225.68,
+      "destination": "lisbon",
+      "distance_km": 2312.1,
+      "duration_min": 247,
+      "id": "berlin-lisbon",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 228.37,
+      "destination": "barcelona",
+      "distance_km": 1498.9,
+      "duration_min": 179,
+      "id": "berlin-barcelona",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 174.01,
+      "destination": "rome",
+      "distance_km": 1182.8,
+      "duration_min": 153,
+      "id": "berlin-rome",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 150.5,
+      "destination": "paris",
+      "distance_km": 877.1,
+      "duration_min": 128,
+      "id": "berlin-paris",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 90.43,
+      "destination": "prague",
+      "distance_km": 280.8,
+      "duration_min": 78,
+      "id": "berlin-prague",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 197.17,
+      "destination": "athens",
+      "distance_km": 1803.5,
+      "duration_min": 205,
+      "id": "berlin-athens",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 204.38,
+      "destination": "istanbul",
+      "distance_km": 1738.0,
+      "duration_min": 199,
+      "id": "berlin-istanbul",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 299.35,
+      "destination": "cairo",
+      "distance_km": 2892.7,
+      "duration_min": 296,
+      "id": "berlin-cairo",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 297.82,
+      "destination": "marrakech",
+      "distance_km": 2894.7,
+      "duration_min": 296,
+      "id": "berlin-marrakech",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 406.79,
+      "destination": "dubai",
+      "distance_km": 4625.0,
+      "duration_min": 440,
+      "id": "berlin-dubai",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 570.35,
+      "destination": "tokyo",
+      "distance_km": 8917.2,
+      "duration_min": 798,
+      "id": "berlin-tokyo",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 539.52,
+      "destination": "bangkok",
+      "distance_km": 8603.1,
+      "duration_min": 771,
+      "id": "berlin-bangkok",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 619.05,
+      "destination": "singapore",
+      "distance_km": 9916.8,
+      "duration_min": 881,
+      "id": "berlin-singapore",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 742.08,
+      "destination": "denpasar",
+      "distance_km": 11568.6,
+      "duration_min": 1019,
+      "id": "berlin-denpasar",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 509.36,
+      "destination": "seoul",
+      "distance_km": 8126.8,
+      "duration_min": 842,
+      "id": "berlin-seoul",
+      "origin": "berlin",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 416.87,
+      "destination": "new-york",
+      "distance_km": 6385.2,
+      "duration_min": 587,
+      "id": "berlin-new-york",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 635.32,
+      "destination": "mexico-city",
+      "distance_km": 9726.4,
+      "duration_min": 975,
+      "id": "berlin-mexico-city",
+      "origin": "berlin",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 702.72,
+      "destination": "lima",
+      "distance_km": 11097.4,
+      "duration_min": 1089,
+      "id": "berlin-lima",
+      "origin": "berlin",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 635.92,
+      "destination": "cape-town",
+      "distance_km": 9624.1,
+      "duration_min": 857,
+      "id": "berlin-cape-town",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 442.86,
+      "destination": "nairobi",
+      "distance_km": 6370.7,
+      "duration_min": 585,
+      "id": "berlin-nairobi",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 235.61,
+      "destination": "reykjavik",
+      "distance_km": 2387.8,
+      "duration_min": 253,
+      "id": "berlin-reykjavik",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 253.98,
+      "destination": "sintra",
+      "distance_km": 2319.7,
+      "duration_min": 248,
+      "id": "berlin-sintra",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 110.46,
+      "destination": "hallstatt",
+      "distance_km": 551.8,
+      "duration_min": 100,
+      "id": "berlin-hallstatt",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 245.75,
+      "destination": "chefchaouen",
+      "distance_km": 2426.8,
+      "duration_min": 257,
+      "id": "berlin-chefchaouen",
+      "origin": "berlin",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 325.14,
+      "destination": "lisbon",
+      "distance_km": 3237.6,
+      "duration_min": 324,
+      "id": "istanbul-lisbon",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 238.44,
+      "destination": "barcelona",
+      "distance_km": 2234.5,
+      "duration_min": 241,
+      "id": "istanbul-barcelona",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 231.96,
+      "destination": "rome",
+      "distance_km": 1374.8,
+      "duration_min": 169,
+      "id": "istanbul-rome",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 229.55,
+      "destination": "paris",
+      "distance_km": 2255.8,
+      "duration_min": 242,
+      "id": "istanbul-paris",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 196.96,
+      "destination": "berlin",
+      "distance_km": 1738.0,
+      "duration_min": 199,
+      "id": "istanbul-berlin",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 171.98,
+      "destination": "prague",
+      "distance_km": 1511.5,
+      "duration_min": 180,
+      "id": "istanbul-prague",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 111.26,
+      "destination": "athens",
+      "distance_km": 562.4,
+      "duration_min": 101,
+      "id": "istanbul-athens",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 202.44,
+      "destination": "cairo",
+      "distance_km": 1236.7,
+      "duration_min": 158,
+      "id": "istanbul-cairo",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 327.0,
+      "destination": "marrakech",
+      "distance_km": 3444.3,
+      "duration_min": 342,
+      "id": "istanbul-marrakech",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 317.1,
+      "destination": "dubai",
+      "distance_km": 2994.7,
+      "duration_min": 304,
+      "id": "istanbul-dubai",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 579.8,
+      "destination": "tokyo",
+      "distance_km": 8945.3,
+      "duration_min": 910,
+      "id": "istanbul-tokyo",
+      "origin": "istanbul",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 495.43,
+      "destination": "bangkok",
+      "distance_km": 7466.2,
+      "duration_min": 677,
+      "id": "istanbul-bangkok",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 558.21,
+      "destination": "singapore",
+      "distance_km": 8641.7,
+      "duration_min": 775,
+      "id": "istanbul-singapore",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 656.35,
+      "destination": "denpasar",
+      "distance_km": 10324.7,
+      "duration_min": 915,
+      "id": "istanbul-denpasar",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 506.17,
+      "destination": "seoul",
+      "distance_km": 7953.4,
+      "duration_min": 717,
+      "id": "istanbul-seoul",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 531.23,
+      "destination": "new-york",
+      "distance_km": 8070.3,
+      "duration_min": 837,
+      "id": "istanbul-new-york",
+      "origin": "istanbul",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 722.11,
+      "destination": "mexico-city",
+      "distance_km": 11426.7,
+      "duration_min": 1117,
+      "id": "istanbul-mexico-city",
+      "origin": "istanbul",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 757.62,
+      "destination": "lima",
+      "distance_km": 12222.1,
+      "duration_min": 1183,
+      "id": "istanbul-lima",
+      "origin": "istanbul",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 536.78,
+      "destination": "cape-town",
+      "distance_km": 8401.7,
+      "duration_min": 865,
+      "id": "istanbul-cape-town",
+      "origin": "istanbul",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 398.07,
+      "destination": "nairobi",
+      "distance_km": 4769.9,
+      "duration_min": 452,
+      "id": "istanbul-nairobi",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 397.77,
+      "destination": "reykjavik",
+      "distance_km": 4121.5,
+      "duration_min": 398,
+      "id": "istanbul-reykjavik",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 323.33,
+      "destination": "sintra",
+      "distance_km": 3255.8,
+      "duration_min": 326,
+      "id": "istanbul-sintra",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 218.08,
+      "destination": "hallstatt",
+      "distance_km": 1417.4,
+      "duration_min": 173,
+      "id": "istanbul-hallstatt",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 308.45,
+      "destination": "chefchaouen",
+      "distance_km": 3046.4,
+      "duration_min": 308,
+      "id": "istanbul-chefchaouen",
+      "origin": "istanbul",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 728.32,
+      "destination": "lisbon",
+      "distance_km": 11878.9,
+      "duration_min": 1044,
+      "id": "singapore-lisbon",
+      "origin": "singapore",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 693.15,
+      "destination": "barcelona",
+      "distance_km": 10875.9,
+      "duration_min": 1071,
+      "id": "singapore-barcelona",
+      "origin": "singapore",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 625.67,
+      "destination": "rome",
+      "distance_km": 10016.5,
+      "duration_min": 999,
+      "id": "singapore-rome",
+      "origin": "singapore",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 694.6,
+      "destination": "paris",
+      "distance_km": 10729.3,
+      "duration_min": 1059,
+      "id": "singapore-paris",
+      "origin": "singapore",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 643.52,
+      "destination": "berlin",
+      "distance_km": 9916.8,
+      "duration_min": 991,
+      "id": "singapore-berlin",
+      "origin": "singapore",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 645.09,
+      "destination": "prague",
+      "distance_km": 9848.2,
+      "duration_min": 875,
+      "id": "singapore-prague",
+      "origin": "singapore",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 575.28,
+      "destination": "athens",
+      "distance_km": 9047.5,
+      "duration_min": 918,
+      "id": "singapore-athens",
+      "origin": "singapore",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 581.48,
+      "destination": "istanbul",
+      "distance_km": 8641.7,
+      "duration_min": 885,
+      "id": "singapore-istanbul",
+      "origin": "singapore",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 548.31,
+      "destination": "cairo",
+      "distance_km": 8259.9,
+      "duration_min": 743,
+      "id": "singapore-cairo",
+      "origin": "singapore",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 752.1,
+      "destination": "marrakech",
+      "distance_km": 11975.7,
+      "duration_min": 1162,
+      "id": "singapore-marrakech",
+      "origin": "singapore",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 423.6,
+      "destination": "dubai",
+      "distance_km": 5837.2,
+      "duration_min": 541,
+      "id": "singapore-dubai",
+      "origin": "singapore",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 391.44,
+      "destination": "tokyo",
+      "distance_km": 5314.5,
+      "duration_min": 497,
+      "id": "singapore-tokyo",
+      "origin": "singapore",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 223.48,
+      "destination": "bangkok",
+      "distance_km": 1427.4,
+      "duration_min": 173,
+      "id": "singapore-bangkok",
+      "origin": "singapore",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 209.12,
+      "destination": "denpasar",
+      "distance_km": 1683.0,
+      "duration_min": 195,
+      "id": "singapore-denpasar",
+      "origin": "singapore",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 408.44,
+      "destination": "seoul",
+      "distance_km": 4672.6,
+      "duration_min": 444,
+      "id": "singapore-seoul",
+      "origin": "singapore",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 937.64,
+      "destination": "new-york",
+      "distance_km": 15333.1,
+      "duration_min": 1442,
+      "id": "singapore-new-york",
+      "origin": "singapore",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 1018.04,
+      "destination": "mexico-city",
+      "distance_km": 16607.3,
+      "duration_min": 1548,
+      "id": "singapore-mexico-city",
+      "origin": "singapore",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 1141.59,
+      "destination": "lima",
+      "distance_km": 18821.5,
+      "duration_min": 1733,
+      "id": "singapore-lima",
+      "origin": "singapore",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 608.92,
+      "destination": "cape-town",
+      "distance_km": 9667.3,
+      "duration_min": 860,
+      "id": "singapore-cape-town",
+      "origin": "singapore",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 489.18,
+      "destination": "nairobi",
+      "distance_km": 7455.2,
+      "duration_min": 676,
+      "id": "singapore-nairobi",
+      "origin": "singapore",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 703.06,
+      "destination": "reykjavik",
+      "distance_km": 11509.2,
+      "duration_min": 1014,
+      "id": "singapore-reykjavik",
+      "origin": "singapore",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 720.47,
+      "destination": "sintra",
+      "distance_km": 11897.3,
+      "duration_min": 1046,
+      "id": "singapore-sintra",
+      "origin": "singapore",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 626.54,
+      "destination": "hallstatt",
+      "distance_km": 9909.5,
+      "duration_min": 990,
+      "id": "singapore-hallstatt",
+      "origin": "singapore",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 726.03,
+      "destination": "chefchaouen",
+      "distance_km": 11641.8,
+      "duration_min": 1135,
+      "id": "singapore-chefchaouen",
+      "origin": "singapore",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 546.08,
+      "destination": "lisbon",
+      "distance_km": 8020.6,
+      "duration_min": 833,
+      "id": "mumbai-lisbon",
+      "origin": "mumbai",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 453.07,
+      "destination": "barcelona",
+      "distance_km": 7031.3,
+      "duration_min": 750,
+      "id": "mumbai-barcelona",
+      "origin": "mumbai",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 435.98,
+      "destination": "rome",
+      "distance_km": 6174.7,
+      "duration_min": 679,
+      "id": "mumbai-rome",
+      "origin": "mumbai",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 460.78,
+      "destination": "paris",
+      "distance_km": 7009.4,
+      "duration_min": 749,
+      "id": "mumbai-paris",
+      "origin": "mumbai",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 450.05,
+      "destination": "berlin",
+      "distance_km": 6286.3,
+      "duration_min": 688,
+      "id": "mumbai-berlin",
+      "origin": "mumbai",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 439.26,
+      "destination": "prague",
+      "distance_km": 6158.0,
+      "duration_min": 568,
+      "id": "mumbai-prague",
+      "origin": "mumbai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 377.28,
+      "destination": "athens",
+      "distance_km": 5170.1,
+      "duration_min": 485,
+      "id": "mumbai-athens",
+      "origin": "mumbai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 409.0,
+      "destination": "istanbul",
+      "distance_km": 4809.3,
+      "duration_min": 455,
+      "id": "mumbai-istanbul",
+      "origin": "mumbai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 365.2,
+      "destination": "cairo",
+      "distance_km": 4357.8,
+      "duration_min": 418,
+      "id": "mumbai-cairo",
+      "origin": "mumbai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 518.78,
+      "destination": "marrakech",
+      "distance_km": 8073.2,
+      "duration_min": 727,
+      "id": "mumbai-marrakech",
+      "origin": "mumbai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 241.99,
+      "destination": "dubai",
+      "distance_km": 1935.1,
+      "duration_min": 216,
+      "id": "mumbai-dubai",
+      "origin": "mumbai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 432.2,
+      "destination": "tokyo",
+      "distance_km": 6723.4,
+      "duration_min": 725,
+      "id": "mumbai-tokyo",
+      "origin": "mumbai",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 288.97,
+      "destination": "bangkok",
+      "distance_km": 3001.2,
+      "duration_min": 305,
+      "id": "mumbai-bangkok",
+      "origin": "mumbai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 376.72,
+      "destination": "singapore",
+      "distance_km": 3903.9,
+      "duration_min": 380,
+      "id": "mumbai-singapore",
+      "origin": "mumbai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 412.97,
+      "destination": "denpasar",
+      "distance_km": 5570.9,
+      "duration_min": 519,
+      "id": "mumbai-denpasar",
+      "origin": "mumbai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 405.8,
+      "destination": "seoul",
+      "distance_km": 5595.0,
+      "duration_min": 521,
+      "id": "mumbai-seoul",
+      "origin": "mumbai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 783.8,
+      "destination": "new-york",
+      "distance_km": 12538.2,
+      "duration_min": 1099,
+      "id": "mumbai-new-york",
+      "origin": "mumbai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 921.0,
+      "destination": "mexico-city",
+      "distance_km": 15645.2,
+      "duration_min": 1468,
+      "id": "mumbai-mexico-city",
+      "origin": "mumbai",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 1007.08,
+      "destination": "lima",
+      "distance_km": 16704.6,
+      "duration_min": 1447,
+      "id": "mumbai-lima",
+      "origin": "mumbai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 525.09,
+      "destination": "cape-town",
+      "distance_km": 8243.0,
+      "duration_min": 851,
+      "id": "mumbai-cape-town",
+      "origin": "mumbai",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 414.95,
+      "destination": "nairobi",
+      "distance_km": 4542.2,
+      "duration_min": 433,
+      "id": "mumbai-nairobi",
+      "origin": "mumbai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 560.63,
+      "destination": "reykjavik",
+      "distance_km": 8334.8,
+      "duration_min": 749,
+      "id": "mumbai-reykjavik",
+      "origin": "mumbai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 546.49,
+      "destination": "sintra",
+      "distance_km": 8040.3,
+      "duration_min": 725,
+      "id": "mumbai-sintra",
+      "origin": "mumbai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 439.08,
+      "destination": "hallstatt",
+      "distance_km": 6162.8,
+      "duration_min": 678,
+      "id": "mumbai-hallstatt",
+      "origin": "mumbai",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 495.21,
+      "destination": "chefchaouen",
+      "distance_km": 7750.3,
+      "duration_min": 700,
+      "id": "mumbai-chefchaouen",
+      "origin": "mumbai",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 389.06,
+      "destination": "lisbon",
+      "distance_km": 5725.7,
+      "duration_min": 532,
+      "id": "toronto-lisbon",
+      "origin": "toronto",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 461.81,
+      "destination": "barcelona",
+      "distance_km": 6402.4,
+      "duration_min": 698,
+      "id": "toronto-barcelona",
+      "origin": "toronto",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 468.14,
+      "destination": "rome",
+      "distance_km": 7081.5,
+      "duration_min": 645,
+      "id": "toronto-rome",
+      "origin": "toronto",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 434.31,
+      "destination": "paris",
+      "distance_km": 6000.4,
+      "duration_min": 555,
+      "id": "toronto-paris",
+      "origin": "toronto",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 427.22,
+      "destination": "berlin",
+      "distance_km": 6475.7,
+      "duration_min": 594,
+      "id": "toronto-berlin",
+      "origin": "toronto",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 471.79,
+      "destination": "prague",
+      "distance_km": 6683.1,
+      "duration_min": 611,
+      "id": "toronto-prague",
+      "origin": "toronto",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 528.29,
+      "destination": "athens",
+      "distance_km": 8097.0,
+      "duration_min": 839,
+      "id": "toronto-athens",
+      "origin": "toronto",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 524.57,
+      "destination": "istanbul",
+      "distance_km": 8193.2,
+      "duration_min": 847,
+      "id": "toronto-istanbul",
+      "origin": "toronto",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 612.63,
+      "destination": "cairo",
+      "distance_km": 9209.4,
+      "duration_min": 932,
+      "id": "toronto-cairo",
+      "origin": "toronto",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 407.6,
+      "destination": "marrakech",
+      "distance_km": 6230.7,
+      "duration_min": 684,
+      "id": "toronto-marrakech",
+      "origin": "toronto",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 691.66,
+      "destination": "dubai",
+      "distance_km": 11071.4,
+      "duration_min": 977,
+      "id": "toronto-dubai",
+      "origin": "toronto",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 636.52,
+      "destination": "tokyo",
+      "distance_km": 10349.9,
+      "duration_min": 1027,
+      "id": "toronto-tokyo",
+      "origin": "toronto",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 824.9,
+      "destination": "bangkok",
+      "distance_km": 13631.4,
+      "duration_min": 1190,
+      "id": "toronto-bangkok",
+      "origin": "toronto",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 924.17,
+      "destination": "singapore",
+      "distance_km": 15001.2,
+      "duration_min": 1415,
+      "id": "toronto-singapore",
+      "origin": "toronto",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 939.9,
+      "destination": "denpasar",
+      "distance_km": 15873.6,
+      "duration_min": 1487,
+      "id": "toronto-denpasar",
+      "origin": "toronto",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 671.5,
+      "destination": "seoul",
+      "distance_km": 10601.0,
+      "duration_min": 1048,
+      "id": "toronto-seoul",
+      "origin": "toronto",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 118.21,
+      "destination": "new-york",
+      "distance_km": 550.0,
+      "duration_min": 100,
+      "id": "toronto-new-york",
+      "origin": "toronto",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 292.44,
+      "destination": "mexico-city",
+      "distance_km": 3261.0,
+      "duration_min": 326,
+      "id": "toronto-mexico-city",
+      "origin": "toronto",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 432.24,
+      "destination": "lima",
+      "distance_km": 6198.1,
+      "duration_min": 681,
+      "id": "toronto-lima",
+      "origin": "toronto",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 800.46,
+      "destination": "cape-town",
+      "distance_km": 13100.8,
+      "duration_min": 1256,
+      "id": "toronto-cape-town",
+      "origin": "toronto",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 736.5,
+      "destination": "nairobi",
+      "distance_km": 12183.4,
+      "duration_min": 1180,
+      "id": "toronto-nairobi",
+      "origin": "toronto",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 374.35,
+      "destination": "reykjavik",
+      "distance_km": 4194.6,
+      "duration_min": 404,
+      "id": "toronto-reykjavik",
+      "origin": "toronto",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 405.13,
+      "destination": "sintra",
+      "distance_km": 5702.4,
+      "duration_min": 530,
+      "id": "toronto-sintra",
+      "origin": "toronto",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 476.02,
+      "destination": "hallstatt",
+      "distance_km": 6791.8,
+      "duration_min": 730,
+      "id": "toronto-hallstatt",
+      "origin": "toronto",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 428.51,
+      "destination": "chefchaouen",
+      "distance_km": 6224.3,
+      "duration_min": 573,
+      "id": "toronto-chefchaouen",
+      "origin": "toronto",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 197.44,
+      "destination": "lisbon",
+      "distance_km": 1453.3,
+      "duration_min": 176,
+      "id": "paris-lisbon",
+      "origin": "paris",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 150.95,
+      "destination": "barcelona",
+      "distance_km": 830.7,
+      "duration_min": 124,
+      "id": "paris-barcelona",
+      "origin": "paris",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 193.98,
+      "destination": "rome",
+      "distance_km": 1106.1,
+      "duration_min": 147,
+      "id": "paris-rome",
+      "origin": "paris",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 150.94,
+      "destination": "berlin",
+      "distance_km": 877.1,
+      "duration_min": 128,
+      "id": "paris-berlin",
+      "origin": "paris",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 173.08,
+      "destination": "prague",
+      "distance_km": 883.1,
+      "duration_min": 128,
+      "id": "paris-prague",
+      "origin": "paris",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 213.22,
+      "destination": "athens",
+      "distance_km": 2096.6,
+      "duration_min": 229,
+      "id": "paris-athens",
+      "origin": "paris",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 260.1,
+      "destination": "istanbul",
+      "distance_km": 2255.8,
+      "duration_min": 242,
+      "id": "paris-istanbul",
+      "origin": "paris",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 310.93,
+      "destination": "cairo",
+      "distance_km": 3211.0,
+      "duration_min": 322,
+      "id": "paris-cairo",
+      "origin": "paris",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 233.71,
+      "destination": "marrakech",
+      "distance_km": 2103.1,
+      "duration_min": 230,
+      "id": "paris-marrakech",
+      "origin": "paris",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 364.22,
+      "destination": "dubai",
+      "distance_km": 5247.3,
+      "duration_min": 492,
+      "id": "paris-dubai",
+      "origin": "paris",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 610.85,
+      "destination": "tokyo",
+      "distance_km": 9712.7,
+      "duration_min": 974,
+      "id": "paris-tokyo",
+      "origin": "paris",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 602.65,
+      "destination": "bangkok",
+      "distance_km": 9442.7,
+      "duration_min": 841,
+      "id": "paris-bangkok",
+      "origin": "paris",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 686.01,
+      "destination": "singapore",
+      "distance_km": 10729.3,
+      "duration_min": 949,
+      "id": "paris-singapore",
+      "origin": "paris",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 783.56,
+      "destination": "denpasar",
+      "distance_km": 12395.1,
+      "duration_min": 1197,
+      "id": "paris-denpasar",
+      "origin": "paris",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 595.8,
+      "destination": "seoul",
+      "distance_km": 8965.3,
+      "duration_min": 912,
+      "id": "paris-seoul",
+      "origin": "paris",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 385.88,
+      "destination": "new-york",
+      "distance_km": 5837.4,
+      "duration_min": 541,
+      "id": "paris-new-york",
+      "origin": "paris",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 568.65,
+      "destination": "mexico-city",
+      "distance_km": 9196.0,
+      "duration_min": 931,
+      "id": "paris-mexico-city",
+      "origin": "paris",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 631.1,
+      "destination": "lima",
+      "distance_km": 10254.5,
+      "duration_min": 1019,
+      "id": "paris-lima",
+      "origin": "paris",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 597.78,
+      "destination": "cape-town",
+      "distance_km": 9341.5,
+      "duration_min": 833,
+      "id": "paris-cape-town",
+      "origin": "paris",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 453.5,
+      "destination": "nairobi",
+      "distance_km": 6484.0,
+      "duration_min": 705,
+      "id": "paris-nairobi",
+      "origin": "paris",
+      "stops": 1
+    },
+    {
+      "base_price_usd": 230.59,
+      "destination": "reykjavik",
+      "distance_km": 2232.9,
+      "duration_min": 241,
+      "id": "paris-reykjavik",
+      "origin": "paris",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 203.01,
+      "destination": "sintra",
+      "distance_km": 1458.8,
+      "duration_min": 176,
+      "id": "paris-sintra",
+      "origin": "paris",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 146.86,
+      "destination": "hallstatt",
+      "distance_km": 848.9,
+      "duration_min": 125,
+      "id": "paris-hallstatt",
+      "origin": "paris",
+      "stops": 0
+    },
+    {
+      "base_price_usd": 206.5,
+      "destination": "chefchaouen",
+      "distance_km": 1645.2,
+      "duration_min": 192,
+      "id": "paris-chefchaouen",
+      "origin": "paris",
+      "stops": 0
+    }
+  ],
+  "seed": "trip-planner-v1"
+}

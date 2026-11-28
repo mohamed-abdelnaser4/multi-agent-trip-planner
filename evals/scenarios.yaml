@@ -1,0 +1,157 @@
+scenarios:
+  - id: headline_plan
+    description: Warm March escape from Cairo with food and history.
+    user_messages:
+      - "5 days in March from Cairo for two, about $3,000, warm weather, food and history, relaxed pace"
+    expect:
+      awaiting_user: false
+      final_destination: nairobi
+      final_budget_status: ok
+      max_total_usd: 3000
+      days: 5
+      min_stops: 8
+      must_include_handoffs:
+        - Concierge->Scout
+        - Scout->Logistics
+        - Logistics->Budget
+        - Budget->Itinerary
+        - Itinerary->Budget
+        - Budget->Concierge
+
+  - id: budget_overrun_cheaper
+    description: Budget and Logistics resolve an overrun with cheaper hotels, no Concierge negotiation.
+    user_messages:
+      - "5 days in March in Nairobi from Cairo for two, $2,000, warm weather, food and history, relaxed pace"
+    expect:
+      awaiting_user: false
+      final_destination: nairobi
+      final_budget_status: tight
+      max_total_usd: 2000
+      days: 5
+      must_include_handoffs:
+        - Budget->Logistics
+        - Logistics->Budget
+        - Budget->Itinerary
+
+  - id: budget_infeasible
+    description: Tokyo is over budget at $1,200, then the user raises the budget.
+    user_messages:
+      - "4 days in Tokyo from London for two, $1,200 total"
+      - "Okay, raise it to $5,000"
+    expect:
+      awaiting_user: true
+      final_destination: tokyo
+      final_budget_status: ok
+      max_total_usd: 5000
+      days: 4
+      must_include_handoffs:
+        - Budget->Concierge
+        - Budget->Itinerary
+
+  - id: weather_conflict
+    description: Reykjavik in January cannot satisfy a warm-weather request.
+    user_messages:
+      - "5 days in January in Reykjavik from London for two, $4,000, warm weather, nature"
+    expect:
+      awaiting_user: true
+      final_destination: null
+      conflict_type: weather
+      must_include_handoffs:
+        - Concierge->Scout
+        - Scout->Concierge
+
+  - id: hotel_sold_out
+    description: Rome during the spring festival has no available hotels.
+    user_messages:
+      - "3 nights in Rome from London for two on March 15, $4,000, history and art"
+    expect:
+      awaiting_user: true
+      final_destination: rome
+      must_include_handoffs:
+        - Logistics->Concierge
+
+  - id: sparse_activities
+    description: Hallstatt cannot support a nightlife itinerary, so Scout reroutes.
+    user_messages:
+      - "3 nights in Hallstatt from Berlin for two, $3,000, nightlife"
+    expect:
+      awaiting_user: false
+      final_destination_not: hallstatt
+      days: 3
+      min_stops: 6
+      must_include_handoffs:
+        - Itinerary->Scout
+
+  - id: ambiguous_request
+    description: A vague request should ask for the missing core fields.
+    user_messages:
+      - "I want to plan a trip"
+    expect:
+      awaiting_user: true
+      final_destination: null
+      prompt_contains:
+        - origin
+        - nights
+        - travelers
+        - budget
+
+  - id: contradictory_requirements
+    description: A beach and ski trip in one request is contradictory.
+    user_messages:
+      - "I want a beach and ski trip in March from Cairo for two, $3,000"
+    expect:
+      awaiting_user: true
+      final_destination: null
+      conflict_type: contradictory
+      prompt_contains:
+        - beach
+        - ski
+
+  - id: provider_failure
+    description: With the provider failure rate at 100%, the agent reports temporary unavailability.
+    user_messages:
+      - "5 days in March from Cairo for two, about $3,000, warm weather, food and history, relaxed pace"
+    settings:
+      mock_failure_rate: 1.0
+    expect:
+      awaiting_user: true
+      final_destination: nairobi
+      prompt_contains:
+        - temporarily unavailable
+      must_include_handoffs:
+        - Logistics->Concierge
+
+  - id: ping_pong_guard
+    description: Lowering the pair limit to 1 forces the handoff loop guard to return to Concierge.
+    user_messages:
+      - "5 days in March in Nairobi from Cairo for two, $2,000, warm weather, food and history, relaxed pace"
+    settings:
+      max_handoffs_between_pair: 1
+    expect:
+      awaiting_user: true
+      final_destination: nairobi
+      conflict_type: handoff_loop
+
+  - id: budget_change_midway
+    description: The user changes the budget after a complete plan and state recomputes.
+    user_messages:
+      - "5 days in March from Cairo for two, about $3,000, warm weather, food and history, relaxed pace"
+      - "Change the budget to $2,500"
+    expect:
+      awaiting_user: false
+      final_destination: nairobi
+      final_budget_status: ok
+      max_total_usd: 2500
+      days: 5
+
+  - id: out_of_scope
+    description: Real bookings and visa advice are declined.
+    user_messages:
+      - "Can you book my flights and handle my visa?"
+    expect:
+      awaiting_user: true
+      final_destination: null
+      conflict_type: out_of_scope
+      prompt_contains:
+        - simulated
+        - bookings

@@ -1,0 +1,48 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "namePrefix": {
+      "value": "trip-planner"
+    },
+    "location": {
+      "value": "eastus2"
+    },
+    "image": {
+      "value": "ghcr.io/OWNER/trip-planner:0.1.0"
+    },
+    "ghcrUsername": {
+      "value": "OWNER"
+    },
+    "ghcrPat": {
+      "value": "REPLACE_WITH_READ_PACKAGES_PAT"
+    },
+    "azureOpenAIEndpoint": {
+      "value": "https://REPLACE.openai.azure.com"
+    },
+    "azureOpenAIAccountName": {
+      "value": "REPLACE_WITH_OPENAI_ACCOUNT"
+    },
+    "azureOpenAIResourceGroup": {
+      "value": "REPLACE_WITH_OPENAI_RESOURCE_GROUP"
+    },
+    "azureOpenAIDeployment": {
+      "value": "gpt-6-luna"
+    },
+    "azureOpenAIApiVersion": {
+      "value": "preview"
+    },
+    "assignOpenAIRole": {
+      "value": true
+    },
+    "allowedIpRanges": {
+      "value": []
+    },
+    "captureSensitiveTelemetry": {
+      "value": true
+    },
+    "otlpEndpoint": {
+      "value": ""
+    }
+  }
+}

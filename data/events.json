@@ -1,0 +1,381 @@
+{
+  "events": [
+    {
+      "days": 7,
+      "destination": "lisbon",
+      "id": "lisbon-e00",
+      "name": "Lisbon Film and Arts Week",
+      "price_multiplier": 1.6,
+      "start_date": "2026-10-15"
+    },
+    {
+      "days": 6,
+      "destination": "lisbon",
+      "id": "lisbon-e01",
+      "name": "Lisbon Winter Lights Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-12-03"
+    },
+    {
+      "days": 7,
+      "destination": "barcelona",
+      "id": "barcelona-e00",
+      "name": "Barcelona Film and Arts Week",
+      "price_multiplier": 1.6,
+      "start_date": "2026-10-21"
+    },
+    {
+      "days": 7,
+      "destination": "barcelona",
+      "id": "barcelona-e01",
+      "name": "Barcelona Harvest Food Fair",
+      "price_multiplier": 1.6,
+      "start_date": "2026-09-14"
+    },
+    {
+      "days": 7,
+      "destination": "rome",
+      "id": "rome-e00",
+      "name": "Rome Harvest Food Fair",
+      "price_multiplier": 1.6,
+      "start_date": "2026-09-17"
+    },
+    {
+      "days": 9,
+      "destination": "rome",
+      "id": "rome-e01",
+      "name": "Rome Spring Lantern Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-03-11"
+    },
+    {
+      "days": 9,
+      "destination": "paris",
+      "id": "paris-e00",
+      "name": "Paris Spring Lantern Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-03-15"
+    },
+    {
+      "days": 7,
+      "destination": "paris",
+      "id": "paris-e01",
+      "name": "Paris Film and Arts Week",
+      "price_multiplier": 1.6,
+      "start_date": "2026-10-14"
+    },
+    {
+      "days": 7,
+      "destination": "berlin",
+      "id": "berlin-e00",
+      "name": "Berlin Harvest Food Fair",
+      "price_multiplier": 1.6,
+      "start_date": "2026-09-10"
+    },
+    {
+      "days": 8,
+      "destination": "berlin",
+      "id": "berlin-e01",
+      "name": "Berlin Summer Music Week",
+      "price_multiplier": 1.6,
+      "start_date": "2026-06-14"
+    },
+    {
+      "days": 8,
+      "destination": "prague",
+      "id": "prague-e00",
+      "name": "Prague Summer Music Week",
+      "price_multiplier": 1.6,
+      "start_date": "2026-06-03"
+    },
+    {
+      "days": 6,
+      "destination": "prague",
+      "id": "prague-e01",
+      "name": "Prague Winter Lights Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-12-05"
+    },
+    {
+      "days": 7,
+      "destination": "athens",
+      "id": "athens-e00",
+      "name": "Athens Film and Arts Week",
+      "price_multiplier": 1.6,
+      "start_date": "2026-10-17"
+    },
+    {
+      "days": 9,
+      "destination": "athens",
+      "id": "athens-e01",
+      "name": "Athens Spring Lantern Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-03-16"
+    },
+    {
+      "days": 8,
+      "destination": "istanbul",
+      "id": "istanbul-e00",
+      "name": "Istanbul Summer Music Week",
+      "price_multiplier": 1.6,
+      "start_date": "2026-06-18"
+    },
+    {
+      "days": 6,
+      "destination": "istanbul",
+      "id": "istanbul-e01",
+      "name": "Istanbul Winter Lights Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-12-22"
+    },
+    {
+      "days": 9,
+      "destination": "cairo",
+      "id": "cairo-e00",
+      "name": "Cairo Spring Lantern Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-03-15"
+    },
+    {
+      "days": 6,
+      "destination": "cairo",
+      "id": "cairo-e01",
+      "name": "Cairo Winter Lights Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-12-03"
+    },
+    {
+      "days": 6,
+      "destination": "marrakech",
+      "id": "marrakech-e00",
+      "name": "Marrakech Winter Lights Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-12-16"
+    },
+    {
+      "days": 7,
+      "destination": "marrakech",
+      "id": "marrakech-e01",
+      "name": "Marrakech Harvest Food Fair",
+      "price_multiplier": 1.6,
+      "start_date": "2026-09-13"
+    },
+    {
+      "days": 7,
+      "destination": "dubai",
+      "id": "dubai-e00",
+      "name": "Dubai Film and Arts Week",
+      "price_multiplier": 1.6,
+      "start_date": "2026-10-08"
+    },
+    {
+      "days": 9,
+      "destination": "dubai",
+      "id": "dubai-e01",
+      "name": "Dubai Spring Lantern Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-03-15"
+    },
+    {
+      "days": 6,
+      "destination": "tokyo",
+      "id": "tokyo-e00",
+      "name": "Tokyo Winter Lights Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-12-20"
+    },
+    {
+      "days": 9,
+      "destination": "tokyo",
+      "id": "tokyo-e01",
+      "name": "Tokyo Spring Lantern Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-03-12"
+    },
+    {
+      "days": 7,
+      "destination": "bangkok",
+      "id": "bangkok-e00",
+      "name": "Bangkok Harvest Food Fair",
+      "price_multiplier": 1.6,
+      "start_date": "2026-09-06"
+    },
+    {
+      "days": 8,
+      "destination": "bangkok",
+      "id": "bangkok-e01",
+      "name": "Bangkok Summer Music Week",
+      "price_multiplier": 1.6,
+      "start_date": "2026-06-12"
+    },
+    {
+      "days": 7,
+      "destination": "singapore",
+      "id": "singapore-e00",
+      "name": "Singapore Film and Arts Week",
+      "price_multiplier": 1.6,
+      "start_date": "2026-10-22"
+    },
+    {
+      "days": 8,
+      "destination": "singapore",
+      "id": "singapore-e01",
+      "name": "Singapore Summer Music Week",
+      "price_multiplier": 1.6,
+      "start_date": "2026-06-06"
+    },
+    {
+      "days": 6,
+      "destination": "denpasar",
+      "id": "denpasar-e00",
+      "name": "Denpasar (Bali) Winter Lights Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-12-14"
+    },
+    {
+      "days": 7,
+      "destination": "denpasar",
+      "id": "denpasar-e01",
+      "name": "Denpasar (Bali) Harvest Food Fair",
+      "price_multiplier": 1.6,
+      "start_date": "2026-09-12"
+    },
+    {
+      "days": 6,
+      "destination": "seoul",
+      "id": "seoul-e00",
+      "name": "Seoul Winter Lights Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-12-08"
+    },
+    {
+      "days": 7,
+      "destination": "seoul",
+      "id": "seoul-e01",
+      "name": "Seoul Film and Arts Week",
+      "price_multiplier": 1.6,
+      "start_date": "2026-10-15"
+    },
+    {
+      "days": 9,
+      "destination": "new-york",
+      "id": "new-york-e00",
+      "name": "New York Spring Lantern Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-03-06"
+    },
+    {
+      "days": 6,
+      "destination": "new-york",
+      "id": "new-york-e01",
+      "name": "New York Winter Lights Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-12-08"
+    },
+    {
+      "days": 6,
+      "destination": "mexico-city",
+      "id": "mexico-city-e00",
+      "name": "Mexico City Winter Lights Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-12-20"
+    },
+    {
+      "days": 9,
+      "destination": "mexico-city",
+      "id": "mexico-city-e01",
+      "name": "Mexico City Spring Lantern Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-03-20"
+    },
+    {
+      "days": 7,
+      "destination": "lima",
+      "id": "lima-e00",
+      "name": "Lima Film and Arts Week",
+      "price_multiplier": 1.6,
+      "start_date": "2026-10-19"
+    },
+    {
+      "days": 8,
+      "destination": "lima",
+      "id": "lima-e01",
+      "name": "Lima Summer Music Week",
+      "price_multiplier": 1.6,
+      "start_date": "2026-06-07"
+    },
+    {
+      "days": 9,
+      "destination": "cape-town",
+      "id": "cape-town-e00",
+      "name": "Cape Town Spring Lantern Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-03-18"
+    },
+    {
+      "days": 8,
+      "destination": "cape-town",
+      "id": "cape-town-e01",
+      "name": "Cape Town Summer Music Week",
+      "price_multiplier": 1.6,
+      "start_date": "2026-06-04"
+    },
+    {
+      "days": 7,
+      "destination": "nairobi",
+      "id": "nairobi-e00",
+      "name": "Nairobi Harvest Food Fair",
+      "price_multiplier": 1.6,
+      "start_date": "2026-09-10"
+    },
+    {
+      "days": 8,
+      "destination": "nairobi",
+      "id": "nairobi-e01",
+      "name": "Nairobi Summer Music Week",
+      "price_multiplier": 1.6,
+      "start_date": "2026-06-04"
+    },
+    {
+      "days": 8,
+      "destination": "reykjavik",
+      "id": "reykjavik-e00",
+      "name": "Reykjavik Summer Music Week",
+      "price_multiplier": 1.6,
+      "start_date": "2026-06-16"
+    },
+    {
+      "days": 6,
+      "destination": "reykjavik",
+      "id": "reykjavik-e01",
+      "name": "Reykjavik Winter Lights Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-12-19"
+    },
+    {
+      "days": 6,
+      "destination": "sintra",
+      "id": "sintra-e00",
+      "name": "Sintra Winter Lights Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-12-05"
+    },
+    {
+      "days": 7,
+      "destination": "hallstatt",
+      "id": "hallstatt-e00",
+      "name": "Hallstatt Film and Arts Week",
+      "price_multiplier": 1.6,
+      "start_date": "2026-10-16"
+    },
+    {
+      "days": 6,
+      "destination": "chefchaouen",
+      "id": "chefchaouen-e00",
+      "name": "Chefchaouen Winter Lights Festival",
+      "price_multiplier": 1.6,
+      "start_date": "2026-12-05"
+    }
+  ],
+  "seed": "trip-planner-v1"
+}

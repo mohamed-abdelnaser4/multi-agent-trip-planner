@@ -1,0 +1,339 @@
+{
+  "cost_tiers": {
+    "1": {
+      "daily_food_transport_usd": 35.0,
+      "hotel_base": 55.0,
+      "label": "budget"
+    },
+    "2": {
+      "daily_food_transport_usd": 55.0,
+      "hotel_base": 85.0,
+      "label": "moderate"
+    },
+    "3": {
+      "daily_food_transport_usd": 80.0,
+      "hotel_base": 125.0,
+      "label": "premium"
+    },
+    "4": {
+      "daily_food_transport_usd": 120.0,
+      "hotel_base": 190.0,
+      "label": "luxury"
+    }
+  },
+  "destinations": [
+    {
+      "cost_tier": 2,
+      "country": "Portugal",
+      "daily_food_transport_usd": 55.0,
+      "id": "lisbon",
+      "lat": 38.72,
+      "lon": -9.14,
+      "name": "Lisbon",
+      "size": "large"
+    },
+    {
+      "cost_tier": 3,
+      "country": "Spain",
+      "daily_food_transport_usd": 80.0,
+      "id": "barcelona",
+      "lat": 41.39,
+      "lon": 2.17,
+      "name": "Barcelona",
+      "size": "large"
+    },
+    {
+      "cost_tier": 3,
+      "country": "Italy",
+      "daily_food_transport_usd": 80.0,
+      "id": "rome",
+      "lat": 41.9,
+      "lon": 12.5,
+      "name": "Rome",
+      "size": "large"
+    },
+    {
+      "cost_tier": 4,
+      "country": "France",
+      "daily_food_transport_usd": 120.0,
+      "id": "paris",
+      "lat": 48.86,
+      "lon": 2.35,
+      "name": "Paris",
+      "size": "large"
+    },
+    {
+      "cost_tier": 3,
+      "country": "Germany",
+      "daily_food_transport_usd": 80.0,
+      "id": "berlin",
+      "lat": 52.52,
+      "lon": 13.4,
+      "name": "Berlin",
+      "size": "large"
+    },
+    {
+      "cost_tier": 2,
+      "country": "Czechia",
+      "daily_food_transport_usd": 55.0,
+      "id": "prague",
+      "lat": 50.08,
+      "lon": 14.44,
+      "name": "Prague",
+      "size": "large"
+    },
+    {
+      "cost_tier": 2,
+      "country": "Greece",
+      "daily_food_transport_usd": 55.0,
+      "id": "athens",
+      "lat": 37.98,
+      "lon": 23.73,
+      "name": "Athens",
+      "size": "large"
+    },
+    {
+      "cost_tier": 2,
+      "country": "Turkey",
+      "daily_food_transport_usd": 55.0,
+      "id": "istanbul",
+      "lat": 41.01,
+      "lon": 28.98,
+      "name": "Istanbul",
+      "size": "large"
+    },
+    {
+      "cost_tier": 1,
+      "country": "Egypt",
+      "daily_food_transport_usd": 35.0,
+      "id": "cairo",
+      "lat": 30.04,
+      "lon": 31.24,
+      "name": "Cairo",
+      "size": "large"
+    },
+    {
+      "cost_tier": 1,
+      "country": "Morocco",
+      "daily_food_transport_usd": 35.0,
+      "id": "marrakech",
+      "lat": 31.63,
+      "lon": -8.0,
+      "name": "Marrakech",
+      "size": "medium"
+    },
+    {
+      "cost_tier": 4,
+      "country": "United Arab Emirates",
+      "daily_food_transport_usd": 120.0,
+      "id": "dubai",
+      "lat": 25.2,
+      "lon": 55.27,
+      "name": "Dubai",
+      "size": "large"
+    },
+    {
+      "cost_tier": 4,
+      "country": "Japan",
+      "daily_food_transport_usd": 120.0,
+      "id": "tokyo",
+      "lat": 35.68,
+      "lon": 139.69,
+      "name": "Tokyo",
+      "size": "large"
+    },
+    {
+      "cost_tier": 1,
+      "country": "Thailand",
+      "daily_food_transport_usd": 35.0,
+      "id": "bangkok",
+      "lat": 13.76,
+      "lon": 100.5,
+      "name": "Bangkok",
+      "size": "large"
+    },
+    {
+      "cost_tier": 3,
+      "country": "Singapore",
+      "daily_food_transport_usd": 80.0,
+      "id": "singapore",
+      "lat": 1.35,
+      "lon": 103.82,
+      "name": "Singapore",
+      "size": "large"
+    },
+    {
+      "cost_tier": 1,
+      "country": "Indonesia",
+      "daily_food_transport_usd": 35.0,
+      "id": "denpasar",
+      "lat": -8.65,
+      "lon": 115.22,
+      "name": "Denpasar (Bali)",
+      "size": "medium"
+    },
+    {
+      "cost_tier": 3,
+      "country": "South Korea",
+      "daily_food_transport_usd": 80.0,
+      "id": "seoul",
+      "lat": 37.57,
+      "lon": 126.98,
+      "name": "Seoul",
+      "size": "large"
+    },
+    {
+      "cost_tier": 4,
+      "country": "United States",
+      "daily_food_transport_usd": 120.0,
+      "id": "new-york",
+      "lat": 40.71,
+      "lon": -74.01,
+      "name": "New York",
+      "size": "large"
+    },
+    {
+      "cost_tier": 2,
+      "country": "Mexico",
+      "daily_food_transport_usd": 55.0,
+      "id": "mexico-city",
+      "lat": 19.43,
+      "lon": -99.13,
+      "name": "Mexico City",
+      "size": "large"
+    },
+    {
+      "cost_tier": 1,
+      "country": "Peru",
+      "daily_food_transport_usd": 35.0,
+      "id": "lima",
+      "lat": -12.05,
+      "lon": -77.04,
+      "name": "Lima",
+      "size": "large"
+    },
+    {
+      "cost_tier": 2,
+      "country": "South Africa",
+      "daily_food_transport_usd": 55.0,
+      "id": "cape-town",
+      "lat": -33.92,
+      "lon": 18.42,
+      "name": "Cape Town",
+      "size": "large"
+    },
+    {
+      "cost_tier": 1,
+      "country": "Kenya",
+      "daily_food_transport_usd": 35.0,
+      "id": "nairobi",
+      "lat": -1.29,
+      "lon": 36.82,
+      "name": "Nairobi",
+      "size": "medium"
+    },
+    {
+      "cost_tier": 4,
+      "country": "Iceland",
+      "daily_food_transport_usd": 120.0,
+      "id": "reykjavik",
+      "lat": 64.15,
+      "lon": -21.94,
+      "name": "Reykjavik",
+      "size": "medium"
+    },
+    {
+      "cost_tier": 2,
+      "country": "Portugal",
+      "daily_food_transport_usd": 55.0,
+      "id": "sintra",
+      "lat": 38.8,
+      "lon": -9.39,
+      "name": "Sintra",
+      "size": "small"
+    },
+    {
+      "cost_tier": 3,
+      "country": "Austria",
+      "daily_food_transport_usd": 80.0,
+      "id": "hallstatt",
+      "lat": 47.56,
+      "lon": 13.65,
+      "name": "Hallstatt",
+      "size": "small"
+    },
+    {
+      "cost_tier": 1,
+      "country": "Morocco",
+      "daily_food_transport_usd": 35.0,
+      "id": "chefchaouen",
+      "lat": 35.17,
+      "lon": -5.27,
+      "name": "Chefchaouen",
+      "size": "small"
+    }
+  ],
+  "origins": [
+    {
+      "id": "cairo",
+      "lat": 30.04,
+      "lon": 31.24,
+      "name": "Cairo"
+    },
+    {
+      "id": "london",
+      "lat": 51.51,
+      "lon": -0.13,
+      "name": "London"
+    },
+    {
+      "id": "dubai",
+      "lat": 25.2,
+      "lon": 55.27,
+      "name": "Dubai"
+    },
+    {
+      "id": "new-york",
+      "lat": 40.71,
+      "lon": -74.01,
+      "name": "New York"
+    },
+    {
+      "id": "berlin",
+      "lat": 52.52,
+      "lon": 13.4,
+      "name": "Berlin"
+    },
+    {
+      "id": "istanbul",
+      "lat": 41.01,
+      "lon": 28.98,
+      "name": "Istanbul"
+    },
+    {
+      "id": "singapore",
+      "lat": 1.35,
+      "lon": 103.82,
+      "name": "Singapore"
+    },
+    {
+      "id": "mumbai",
+      "lat": 19.08,
+      "lon": 72.88,
+      "name": "Mumbai"
+    },
+    {
+      "id": "toronto",
+      "lat": 43.65,
+      "lon": -79.38,
+      "name": "Toronto"
+    },
+    {
+      "id": "paris",
+      "lat": 48.86,
+      "lon": 2.35,
+      "name": "Paris"
+    }
+  ],
+  "seed": "trip-planner-v1"
+}
